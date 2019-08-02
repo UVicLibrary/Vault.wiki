@@ -1,6 +1,6 @@
 # Vault at UVic Libraries
 
-Welcome to the Wiki for Vault, an instance of Hyku at UVic Libraries.
+Welcome to the Wiki for Vault, an instance of Hyku at UVic Libraries!
 
 * click on the toolbar to the right to explore the wiki or
 * add a new page (top right corner) or
