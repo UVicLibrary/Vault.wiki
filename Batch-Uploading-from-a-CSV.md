@@ -1,6 +1,6 @@
 While logged in, go to **Dashboard > Cdm Migrator < Cdm Mapping Tool**.
 
-![](https://drive.google.com/file/d/1TuW4MNRcrwHhI58WRQcQfywzdM6kqOzM/view?usp=sharing)
+![](https://upload.wikimedia.org/wikipedia/commons/4/4e/Artesonraju3.jpg)
 
 ## Modifying the CSV
 
