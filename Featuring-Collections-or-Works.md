@@ -1,7 +1,7 @@
 ## Cheatsheet
 * **Feature a Collection** - Dashboard > Collections (sidebar) > All Collections > [Pick a collection] > Feature/Unfeature
 * **Feature a Work** - Dashboard > Works (sidebar) > All Works > [Pick a work] > Feature/Unfeature
-* **Feature a Researcher - 
+* **Feature a Researcher** - 
 
 Featured collections and featured works are displayed on the home page ([vault.library.uvic.ca](http://vault.library.uvic.ca)). Currently, we can feature up to six collections and up to six works. Click each tab below the main heading to cycle between categories (collections, works, researchers).  
 
