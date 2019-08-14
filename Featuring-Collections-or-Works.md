@@ -13,10 +13,12 @@ To feature a collection or work, these three criteria must be met:
 ![Screenshot of the Vault home page](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/homepage_featured_collections.png)
 
 ## How to Feature a Collection or Work
-To feature a collection or work, go to its page in the Dashboard by clicking **Collections or Works** in the sidebar, depending on what you want to feature. Pick the collection or work from the list. Then click the **Feature button**. If you can't feature a collection or work, there will be a message explaining why the button is disabled.
+To feature a collection or work, go to its page in the Dashboard by clicking **Collections or Works** in the sidebar, depending on what you want to feature. Pick the collection or work from the list. Then click the **Feature button**. If you can't feature a collection or work, there will be a message explaining why the button is disabled. 
+ 
+This is the same page you would navigate to in order to unfeature a collection or work.
 
-![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/sidebar.png)
-![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/collection_toolbar.png)
+![screenshot of dashboard sidebar](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/sidebar.png)
+![screenshot of toolbar for un/featuring collections](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/collection_toolbar.png)
 
 ## How to Feature a Researcher
 ...
