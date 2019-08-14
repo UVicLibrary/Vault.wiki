@@ -1,4 +1,4 @@
-## Cheatsheet (Jump to)
+## Cheatsheet
 * **Feature a Collection** - Dashboard > Collections (sidebar) > All Collections > [Pick a collection] > Feature/Unfeature
 * **Feature a Work** - Dashboard > Works (sidebar) > All Works > [Pick a work] > Feature/Unfeature
 * **Feature a Researcher** - 
