@@ -1,8 +1,8 @@
-## Cheatsheet
+## Jump to
 * **Feature a Collection** - Dashboard > Collections (sidebar) > All Collections > [Pick a collection] > Feature/Unfeature
 * **Feature a Work** - Dashboard > Works (sidebar) > All Works > [Pick a work] > Feature/Unfeature
 * **Feature a Researcher** - Dashboard > Settings > Content Blocks (sidebar) > Featured Researcher tab
-* **Change the order of featured collections/works** - Homepage (scroll down) > 
+* **Change the order of featured collections/works** - Home page (scroll down) > Drag and drop grey handle > Click Save order button
 
 Featured collections and featured works are displayed on the home page ([vault.library.uvic.ca](http://vault.library.uvic.ca)). Currently, we can feature up to six collections and up to six works. Click each tab below the main heading to cycle between categories (collections, works, researchers).  
 
@@ -24,8 +24,9 @@ This is the same page for unfeaturing a collection or work.
 ## How to Feature a Researcher
 Go to the Dashboard and **click Settings** on the sidebar. A dropdown list will appear. Click on **Content Blocks** and then the **Featured Researcher** tab. Here, you can edit the text or upload an image/thumbnail to display on the homepage.
 
-![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/content_blocks.png)
-<img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/content_blocks_all.png" />
+![Sidebar links for content blocks](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/content_blocks.png)
+![Interface for changing featured researcher](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/content_blocks_all.png)
 
 ## How to Change the Order of Featured Collections or Works
-
+On the home page below the "Featured" cards, you'll find a sortable list of the currently featured works and collections. **Drag and drop the grey handle** of the collection or work you want to move. Then **click Save Order** to save these changes.
+![home page interface for changing order of featured items](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/change_featured_order.png)
