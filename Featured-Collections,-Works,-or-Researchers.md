@@ -1,8 +1,8 @@
 ## Jump to
-* **Feature a Collection** - Dashboard > Collections (sidebar) > All Collections > [Pick a collection] > Feature/Unfeature
-* **Feature a Work** - Dashboard > Works (sidebar) > All Works > [Pick a work] > Feature/Unfeature
-* **Feature a Researcher** - Dashboard > Settings > Content Blocks (sidebar) > Featured Researcher tab
-* **Change the order of featured collections/works** - Home page (scroll down) > Drag and drop grey handle > Click Save order button
+* [**Feature a Collection**](#how-to-feature-a-collection-or-work) - Dashboard > Collections (sidebar) > All Collections > [Pick a collection] > Feature/Unfeature
+* [**Feature a Work**](#how-to-feature-a-collection-or-work) - Dashboard > Works (sidebar) > All Works > [Pick a work] > Feature/Unfeature
+* [**Feature a Researcher**](#how-to-feature-a-researcher) - Dashboard > Settings > Content Blocks (sidebar) > Featured Researcher tab
+* [**Change the order of featured collections/works**](#how-to-change-the-order-of-featured-collections-or-works) - Home page (scroll down) > Drag and drop grey handle > Click Save order button
 
 Featured collections and featured works are displayed on the home page ([vault.library.uvic.ca](http://vault.library.uvic.ca)). Currently, we can feature up to six collections and up to six works. Click each tab below the main heading to cycle between categories (collections, works, researchers).  
 
@@ -29,4 +29,5 @@ Go to the Dashboard and **click Settings** on the sidebar. A dropdown list will 
 
 ## How to Change the Order of Featured Collections or Works
 On the home page below the "Featured" cards, you'll find a sortable list of the currently featured works and collections. **Drag and drop the grey handle** of the collection or work you want to move. Then **click Save Order** to save these changes.
+
 ![home page interface for changing order of featured items](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/change_featured_order.png)
