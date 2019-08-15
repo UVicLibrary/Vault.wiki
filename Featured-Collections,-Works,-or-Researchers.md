@@ -1,7 +1,8 @@
 ## Cheatsheet
 * **Feature a Collection** - Dashboard > Collections (sidebar) > All Collections > [Pick a collection] > Feature/Unfeature
 * **Feature a Work** - Dashboard > Works (sidebar) > All Works > [Pick a work] > Feature/Unfeature
-* **Feature a Researcher** - Dashboard > Content Blocks (sidebar) > Featured Researcher tab
+* **Feature a Researcher** - Dashboard > Settings > Content Blocks (sidebar) > Featured Researcher tab
+* **Change the order of featured collections/works** - Homepage (scroll down) > 
 
 Featured collections and featured works are displayed on the home page ([vault.library.uvic.ca](http://vault.library.uvic.ca)). Currently, we can feature up to six collections and up to six works. Click each tab below the main heading to cycle between categories (collections, works, researchers).  
 
@@ -15,10 +16,16 @@ To feature a collection or work, these three criteria must be met:
 ## How to Feature a Collection or Work
 To feature a collection or work, go to its page in the Dashboard by clicking **Collections or Works** in the sidebar, depending on what you want to feature. Pick the collection or work from the list. Then click the **Feature button**. If you can't feature a collection or work, there will be a message explaining why the button is disabled. 
  
-This is the same page you would navigate to in order to unfeature a collection or work.
+This is the same page for unfeaturing a collection or work.
 
 ![screenshot of dashboard sidebar](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/sidebar.png)
-![screenshot of toolbar for un/featuring collections](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/collection_toolbar.png)
+![screenshot of toolbar for unfeaturing collections](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/collection_toolbar.png)
 
 ## How to Feature a Researcher
-...
+Go to the Dashboard and **click Settings** on the sidebar. A dropdown list will appear. Click on **Content Blocks** and then the **Featured Researcher** tab. Here, you can edit the text or upload an image/thumbnail to display on the homepage.
+
+![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/content_blocks.png)
+<img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/content_blocks_all.png" width="65%" />
+
+## How to Change the Order of Featured Collections or Works
+
