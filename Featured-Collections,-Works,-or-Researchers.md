@@ -33,11 +33,11 @@ On the home page below the "Featured" cards, you'll find a sortable list of the 
 ![home page interface for changing order of featured items](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/change_featured_order.png)
 
 ## Notes for Developers
-### Related Files
+### Related files
 These partials are in views/hyrax/homepage
 `_home_content` is everything that isn't the header/footer
 `_sortable_featured` is the partial for the "change order" interface
 `_card` is rendered for every featured collection or work. It needs a local variable `presenter` that takes each item in `@featured_collection_list.collection_presenters` or `Hyrax::WorkShowPresenter`.
 
-### How Vault Determines Which Button to Show (Feature/Unfeature)
+### How Vault determines which button to show (Feature/Unfeature)
 To change the max number of featured works or collections, ...
