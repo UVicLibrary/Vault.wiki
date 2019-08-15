@@ -39,4 +39,5 @@ These partials are in views/hyrax/homepage
 `_sortable_featured` is the partial for the "change order" interface
 `_card` is rendered for every featured collection or work. It needs a local variable `presenter` that takes each item in `@featured_collection_list.collection_presenters` or `Hyrax::WorkShowPresenter`.
 
+### How Vault Determines Which Button to Show (Feature/Unfeature)
 To change the max number of featured works or collections, ...
