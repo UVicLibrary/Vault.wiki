@@ -25,7 +25,7 @@ This is the same page for unfeaturing a collection or work.
 Go to the Dashboard and **click Settings** on the sidebar. A dropdown list will appear. Click on **Content Blocks** and then the **Featured Researcher** tab. Here, you can edit the text or upload an image/thumbnail to display on the homepage.
 
 ![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/content_blocks.png)
-<img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/content_blocks_all.png" width="65%" />
+<img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/content_blocks_all.png" />
 
 ## How to Change the Order of Featured Collections or Works
 
