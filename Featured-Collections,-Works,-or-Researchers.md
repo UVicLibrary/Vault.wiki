@@ -35,5 +35,8 @@ On the home page below the "Featured" cards, you'll find a sortable list of the 
 ## Notes for Developers
 ### Related Files
 These partials are in views/hyrax/homepage
+`_home_content` is everything that isn't the header/footer
 `_sortable_featured` is the partial for the "change order" interface
-`_card` is rendered for every featured collection or work. It needs a local variable `presenter` that is either a Hyrax::Collections or `Hyrax::WorkShowPresenter`.
+`_card` is rendered for every featured collection or work. It needs a local variable `presenter` that takes each item in `@featured_collection_list.collection_presenters` or `Hyrax::WorkShowPresenter`.
+
+To change the max number of featured works or collections, ...
