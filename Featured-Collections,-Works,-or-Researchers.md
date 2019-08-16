@@ -1,4 +1,4 @@
-## Jump to
+## Cheatsheet (Jump to)
 * [**Feature a Collection**](#how-to-feature-a-collection-or-work) - Dashboard > Collections (sidebar) > All Collections > [Pick a collection] > Feature/Unfeature
 * [**Feature a Work**](#how-to-feature-a-collection-or-work) - Dashboard > Works (sidebar) > All Works > [Pick a work] > Feature/Unfeature
 * [**Feature a Researcher**](#how-to-feature-a-researcher) - Dashboard > Settings > Content Blocks (sidebar) > Featured Researcher tab
