@@ -25,11 +25,19 @@ It's assumed that you have access to edit collections, are logged in, and know h
 
 For navigating the interface, instructions are written like this: Dashboard > Collections > All Collections tab > [Pick a collection]  
 
-&gt; means click the button, tab, etc. with the name following the >. [Square brackets] indicate that the following word or phrase is *not* the name of a label but a literal instruction to click the name of a collection. In the example above, you would reach the page for a specific collection.
+&gt; means click the button, tab, etc. with the name following the >. [Square brackets] indicate that the following word or phrase is *not* the name of a label but a literal instruction to click the name of a collection. In the example above, you would reach the page for a specific collection. Except for the cheatsheet, instructions **are generally bolded**.
 
 ## Adding Images to This Wiki
 
-Adding images to a wiki is different from adding images to an issue on Github. 
+Adding images to a wiki is different from adding images to an issue on Github. Wiki images must have a URL (i.e. be hosted and accessible online). If you're using an image you found online, this is fine. But we often want to include screenshots in our documentation.
+
+I've created a Github repo (repository) for [Vault wiki images here](https://github.com/eltiffster/vaultWikiImages). To embed an image into a wiki page, follow these steps:
+1. Go to the [repo page](https://github.com/eltiffster/vaultWikiImages) and **drag and drop** the image there.
+2. Click the green **Commit changes** button.
+3. Your image should now appear in the list of files. **Click the name of your image to** view it.
+4. Click **Download**. Then **copy the URL to the clipboard**. It should start with "raw.githubusercontent..."
+5. In the editing interface for a page, click on the image icon and **paste the URL** there. **Click ok**.
+6. **Click the preview tab** to see your image, or **click Save Page** to commit your changes.
 
 ## Cheatsheet (Jump to)
 
