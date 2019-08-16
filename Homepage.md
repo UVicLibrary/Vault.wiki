@@ -21,7 +21,7 @@ To add an empty line, end a line with two spaces and then hit Enter twice.
 
 It's assumed that you have access to edit collections, are logged in, and know how to get to the Dashboard.
 
-For navigating the interface, instructions are written like this: Dashboard > Collections > All Collections tab > [Pick a collection]  
+For navigating the interface, instructions are written like this: <br/>Dashboard > Collections > All Collections tab > [Pick a collection]  
 
 &gt; means click the button, tab, etc. with the name following the >. [Square brackets] indicate that the following word or phrase is *not* the name of a label but a literal instruction to click the name of a collection. In the example above, you would reach the page for a specific collection. Except for the cheatsheet, instructions **are generally bolded**.
 
