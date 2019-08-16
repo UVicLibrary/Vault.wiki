@@ -1,6 +1,6 @@
 ## Cheatsheet (Jump to)
-* [**Feature a Collection**](#how-to-feature-a-collection-or-work) - Dashboard > Collections (sidebar) > All Collections > [Pick a collection] > Feature/Unfeature
-* [**Feature a Work**](#how-to-feature-a-collection-or-work) - Dashboard > Works (sidebar) > All Works > [Pick a work] > Feature/Unfeature
+* [**Feature a Collection**](#how-to-feature-a-collection) - Dashboard > Collections (sidebar) > All Collections > [Pick a collection] > Feature/Unfeature
+* [**Feature a Work**](#how-to-feature-a-work) - Dashboard > Works (sidebar) > All Works > [Pick a work] > Feature/Unfeature
 * [**Feature a Researcher**](#how-to-feature-a-researcher) - Dashboard > Settings > Content Blocks (sidebar) > Featured Researcher tab
 * [**Change the order of featured collections/works**](#how-to-change-the-order-of-featured-collections-or-works) - Home page (scroll down) > Drag and drop grey handle > Save order button
 * [**Notes for Developers**](#notes-for-developers)
@@ -14,13 +14,18 @@ To feature a collection or work, these three criteria must be met:
 
 ![Screenshot of the Vault home page](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/homepage_featured_collections.png)
 
-## How to Feature a Collection or Work
-To feature a collection or work, go to its page in the Dashboard by clicking **Collections or Works** in the sidebar, depending on what you want to feature. Pick the collection or work from the list. Then click the **Feature button**. If you can't feature a collection or work, there will be a message explaining why the button is disabled. 
+## How to Feature a Collection
+To feature a collection, go to its page in the Dashboard by clicking **Collections** in the sidebar and click the name of the collection from the list. Then click the **Feature button**. If you can't feature a collection, there will be a message explaining why the button is disabled. 
  
-This is the same page for unfeaturing a collection or work.
+This is the same page for unfeaturing a collection.
 
 ![screenshot of dashboard sidebar](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/sidebar.png)
 ![screenshot of toolbar for unfeaturing collections](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/collection_toolbar.png)
+
+## How to Feature a Work
+Go to the public page for the work you want to feature (can be **Dashboard > Works > [click the name of a work]**). Click Feature/Unfeature button next to the Work title.  
+
+![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/work_toolbar.png)
 
 ## How to Feature a Researcher
 Go to the Dashboard and **click Settings** on the sidebar. A dropdown list will appear. Click on **Content Blocks** and then the **Featured Researcher** tab. Here, you can edit the text or upload an image/thumbnail to display on the homepage.
