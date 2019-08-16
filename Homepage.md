@@ -1,4 +1,4 @@
-# Vault at UVic Libraries
+# Welcome and Conventions for this Guide
 
 Welcome to the Wiki for Vault, an instance of Hyku at UVic Libraries!
 
