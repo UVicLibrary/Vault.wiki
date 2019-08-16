@@ -3,6 +3,7 @@
 * [**Feature a Work**](#how-to-feature-a-collection-or-work) - Dashboard > Works (sidebar) > All Works > [Pick a work] > Feature/Unfeature
 * [**Feature a Researcher**](#how-to-feature-a-researcher) - Dashboard > Settings > Content Blocks (sidebar) > Featured Researcher tab
 * [**Change the order of featured collections/works**](#how-to-change-the-order-of-featured-collections-or-works) - Home page (scroll down) > Drag and drop grey handle > Save order button
+* [**Notes for Developers**](#notes-for-developers)
 
 Featured collections and featured works are displayed on the home page ([vault.library.uvic.ca](http://vault.library.uvic.ca)). Currently, we can feature up to six collections and up to six works. Click each tab below the main heading to cycle between categories (collections, works, researchers).  
 
