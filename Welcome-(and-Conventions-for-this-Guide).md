@@ -36,10 +36,15 @@ I've created a Github repo (repository) for [Vault wiki images here](https://git
 2. Click the green **Commit changes** button.
 3. Your image should now appear in the list of files. **Click the name of your image to** view it.
 4. Click **Download**. Then **copy the URL to the clipboard**. It should start with "raw.githubusercontent..."
-5. In the editing interface for a page, click on the image icon and **paste the URL** there. **Click ok**.
+5. In the editing interface for a page, click on the image icon. ![Add image button on Github Wiki](https://help.github.com/assets/images/help/wiki/wiki_add_image.png) **Paste the URL** there and **Click ok**.
 6. **Click the preview tab** to see your image, or **click Save Page** to commit your changes.
 
 ## Cheatsheet (Jump to)
+At the top of some pages, you'll see a bullet list or "table of contents" that contains links to other headings/sections on the same wiki page. To make one, follow these steps:
+1. The text you want to link to should be a heading (highlight the text and use the **h1**, **h2**, or **h3** buttons).
+2. To make the cheatsheet, **make a bullet list** of all your heading titles. **Enclose each title** in square brackets.
+3. After the closing square bracket, type (#) and, after the hash, type the heading title in lowercase with hyphens between words (see the example below).
+4. **Preview** the changes or **click Save Page** to save them.
 
 ## Notes for Developers
 
