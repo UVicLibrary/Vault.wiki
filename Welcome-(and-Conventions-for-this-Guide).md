@@ -32,7 +32,7 @@ For navigating the interface, instructions are written like this: Dashboard > Co
 Adding images to a wiki is different from adding images to an issue on Github. Wiki images must have a URL (i.e. be hosted and accessible online). If you're using an image you found online, this is fine. But we often want to include screenshots in our documentation.
 
 I've created a Github repo (repository) for [Vault wiki images here](https://github.com/eltiffster/vaultWikiImages). To embed an image into a wiki page, follow these steps:
-1. Go to the [repo page](https://github.com/eltiffster/vaultWikiImages) and **drag and drop** the image there.
+1. Go to the [repo page](https://github.com/eltiffster/vaultWikiImages) and **drag and drop** the image from an Explorer window. Repeat this step with as many images as you like.
 2. Click the green **Commit changes** button.
 3. Your image should now appear in the list of files. **Click the name of your image to** view it.
 4. Click **Download**. Then **copy the URL to the clipboard**. It should start with "raw.githubusercontent..."
@@ -45,6 +45,8 @@ At the top of some pages, you'll see a bullet list or "table of contents" that c
 2. To make the cheatsheet, **make a bullet list** of all your heading titles. **Enclose each title** in square brackets.
 3. After the closing square bracket, type (#) and, after the hash, type the heading title in lowercase with hyphens between words (see the example below).
 4. **Preview** the changes or **click Save Page** to save them.
+![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/editing_cheatsheet.png)
+![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/cheatsheet_preview.png)
 
 ## Notes for Developers
 
