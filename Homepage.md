@@ -15,7 +15,7 @@ See more detailed instructions below:
   * [Notes for Developers](#notes-for-developers)
 
 ## Conventions
-This wiki is written in [Markdown](https://www.markdownguide.org/getting-started), although you don't need to know it because Github has a graphic interface for editing that is similar to WordPress. For more information about editing in Markdown, click on the help icon in the editing interface or see [this cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+This wiki is written in [Markdown](https://www.markdownguide.org/getting-started), although you don't need to know it: Github has a graphic interface for editing pages (similar to WordPress). For more information about editing in Markdown, click on the help icon in the editing interface or see [this cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
 To add an empty line, end a line with two spaces and then hit Enter twice.
 
