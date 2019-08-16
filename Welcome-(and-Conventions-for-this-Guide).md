@@ -45,8 +45,8 @@ At the top of some pages, you'll see a bullet list or "table of contents" that c
 2. To make the cheatsheet, **make a bullet list** of all your heading titles. **Enclose each title** in square brackets.
 3. After the closing square bracket, type (#) and, after the hash, type the heading title in lowercase with hyphens between words (see the example below).
 4. **Preview** the changes or **click Save Page** to save them.
-<img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/editing_cheatsheet.png" width="45%"/>
+<img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/editing_cheatsheet.png" width="55%"/>
 <img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/cheatsheet_preview.png" width="40%"/>
 
 ## Notes for Developers
-
+These are notes about files and code for Vault's backend. You can safely ignore these if you only interact with Vault through the interface.
