@@ -1,5 +1,3 @@
-# Welcome and Conventions for this Guide
-
 Welcome to the Wiki for Vault, an instance of Hyku at UVic Libraries!
 
 * click on the sidebar to the right to explore the wiki or
