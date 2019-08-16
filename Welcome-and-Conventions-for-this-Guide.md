@@ -40,7 +40,9 @@ I've created a Github repo (repository) for [Vault wiki images here](https://git
 6. **Click the preview tab** to see your image, or **click Save Page** to commit your changes.
 
 ## Cheatsheet (Jump to)
-At the top of some pages, you'll see a bullet list or "table of contents" that contains links to other headings/sections on the same wiki page. To make one, follow these steps:
+At the top of some pages, you'll see a bullet list or "table of contents" that contains links to other headings/sections on the same wiki page. You can see an example at the [page for featuring items](https://github.com/UVicLibrary/Vault/wiki/Featured-Collections,-Works,-or-Researcher).  
+
+To make one, follow these steps:
 1. The text you want to link to should be a heading (highlight the text and use the **h1**, **h2**, or **h3** buttons).
 2. To make the cheatsheet, **make a bullet list** of all your heading titles. **Enclose each title** in square brackets.
 3. After the closing square bracket, type (#) and, after the hash, type the heading title in lowercase with hyphens between words (see the example below).
