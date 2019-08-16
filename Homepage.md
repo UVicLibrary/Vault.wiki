@@ -38,7 +38,7 @@ I've created a Github repo (repository) for [Vault wiki images here](https://git
 6. **Click the preview tab** to see your image, or **click Save Page** to commit your changes.
 
 ## Cheatsheet (Jump to)
-At the top of some pages, you'll see a bullet list or "table of contents" that contains links to other headings/sections on the same wiki page. You can see an example at the [page for featuring items](https://github.com/UVicLibrary/Vault/wiki/Featured-Collections,-Works,-or-Researcher).  
+At the top of some pages, you'll see a bullet list or "table of contents" that contains links to other headings/sections on the same wiki page. You can see an example at the [page for featuring items](https://github.com/UVicLibrary/Vault/wiki/Featured-Collections,-Works,-or-Researchers).  
 
 To make one, follow these steps:
 1. The text you want to link to should be a heading (highlight the text and use the **h1**, **h2**, or **h3** buttons).
