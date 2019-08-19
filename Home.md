@@ -15,7 +15,7 @@ See more detailed instructions below:
   * [Notes for Developers](#notes-for-developers)
 
 ## Conventions
-This wiki is written in [Markdown](https://www.markdownguide.org/getting-started), although you don't need to know it: Github has a graphic interface for editing pages (similar to WordPress). For more information about editing in Markdown, click on the help icon in the editing interface or see [this cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+Github has a graphic interface for editing pages (similar to WordPress). Underneath that, this wiki is written in [Markdown](https://www.markdownguide.org/getting-started). For more information about editing in Markdown, click on the help icon in the editing interface or see [this cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
 To add an empty line, end a line with two spaces and then hit Enter twice.
 
@@ -27,26 +27,28 @@ For navigating the interface, instructions are written like this: <br/>Dashboard
 
 ## Adding Images to This Wiki
 
-Adding images to a wiki is different from adding images to an issue on Github. Wiki images must have a URL (i.e. be hosted and accessible online). If you're using an image you found online, this is fine. But we often want to include screenshots in our documentation.
+Adding images to a wiki is different from adding images to an issue on Github. Wiki images must have a URL (i.e. images be hosted and accessible online). If you're using an image you found online, this is fine. But we often want to include screenshots in our documentation.
 
 I've created a Github repo (repository) for [Vault wiki images here](https://github.com/eltiffster/vaultWikiImages). To upload and embed an image into a wiki page, follow these steps:
 1. Go to the [repo page](https://github.com/eltiffster/vaultWikiImages) and **drag and drop** the image from an Explorer window. Repeat this step with as many images as you like.
 2. Click the green **Commit changes** button.
-3. Your image should now appear in the list of files. **Click the name of your image to** view it.
+3. Your image should now appear in the list of files. **Click the name of your image** to view it.
 4. Click **Download**. Then **copy the URL to the clipboard**. It should start with "raw.githubusercontent..."
 5. In the editing interface for a page, click on the image icon. ![Add image button on Github Wiki](https://help.github.com/assets/images/help/wiki/wiki_add_image.png) **Paste the URL** there and **Click ok**.
 6. **Click the preview tab** to see your image, or **click Save Page** to commit your changes.
 
 ## Cheatsheet (Jump to)
-At the top of some pages, you'll see a bullet list or "table of contents" that contains links to other headings/sections on the same wiki page. You can see an example at the [page for featuring items](https://github.com/UVicLibrary/Vault/wiki/Featured-Collections,-Works,-or-Researchers).  
+At the top of some pages, you'll see a bullet list or "table of contents" that contains links to other headings/sections on the same wiki page. You can see another example at the [page for featuring items](https://github.com/UVicLibrary/Vault/wiki/Featured-Collections,-Works,-or-Researchers).  
 
 To make one, follow these steps:
 1. The text you want to link to should be a heading (highlight the text and use the **h1**, **h2**, or **h3** buttons).
 2. To make the cheatsheet, **make a bullet list** of all your heading titles. **Enclose each title** in square brackets.
 3. After the closing square bracket, type (#) and, after the hash, type the heading title in lowercase with hyphens between words (see the example below).
-4. **Preview** the changes or **click Save Page** to save them.
+4. **Preview** the changes or **click Save Page** to save them.  
+
+The image on the left is what the "jump to" looks like in the edit box. The image on the right is what that text looks like when published.
 <img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/editing_cheatsheet.png" width="55%"/>
 <img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/cheatsheet_preview.png" width="40%"/>
 
 ## Notes for Developers
-These are notes about files and code for Vault's backend. You can safely ignore these if you only interact with Vault through the interface.
+These are notes about files and code for Vault's backend. (Feel free to ignore them if they're not relevant to you.)
