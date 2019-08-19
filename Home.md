@@ -46,7 +46,8 @@ To make one, follow these steps:
 3. After the closing square bracket, type (#) and, after the hash, type the heading title in lowercase with hyphens between words (see the example below).
 4. **Preview** the changes or **click Save Page** to save them.  
 
-The image on the left is what the "jump to" looks like in the edit box. The image on the right is what that text looks like when published.
+The image on the left is what the "jump to" looks like in the edit box. The image on the right is what that text looks like when published.  
+
 <img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/editing_cheatsheet.png" width="55%"/>
 <img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/cheatsheet_preview.png" width="40%"/>
 
