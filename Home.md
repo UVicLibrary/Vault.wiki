@@ -15,11 +15,11 @@ See more detailed instructions below:
   * [Notes for Developers](#notes-for-developers)
 
 ## Conventions
+The instructions in this wiki assume that you have access to edit collections and works, are logged in, and know how to get to the Dashboard.
+
 Github has a graphic interface for editing pages (similar to WordPress). Underneath that, this wiki is written in [Markdown](https://www.markdownguide.org/getting-started). For more information about editing in Markdown, click on the help icon in the editing interface or see [this cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
-To add an empty line, end a line with two spaces and then hit Enter twice.
-
-It's assumed that you have access to edit collections, are logged in, and know how to get to the Dashboard.
+To add an empty line, end a line with two spaces and then hit Enter twice.  
 
 For navigating the interface, instructions are written like this: <br/>Dashboard > Collections > All Collections tab > [Pick a collection]  
 
