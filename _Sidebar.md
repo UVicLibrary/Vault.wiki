@@ -1,1 +1,0 @@
-[Test](https://github.com/UVicLibrary/Vault/wiki/Featured-Collections,-Works,-or-Researchers)
