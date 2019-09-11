@@ -7,7 +7,7 @@
 
 Featured collections and featured works are displayed on the home page ([vault.library.uvic.ca](http://vault.library.uvic.ca)). Currently, we can feature up to six collections and up to six works. Click each tab below the main heading to cycle between categories (collections, works, researchers).  
 
-To feature a collection or work, these three criteria must be met:
+**To feature a collection or work, these three criteria must be met**:
 1. You have the right permissions (e.g. you are an admin) to feature the collection or work
 2. There are five or fewer featured items in that category already (the one you are about to add being the sixth)
 3. The collection or work you want to feature is public
