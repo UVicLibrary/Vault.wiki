@@ -1,5 +1,3 @@
-**Note:** The following instructions are for developers.
-
 ## Cheatsheet (Jump to)
 * **[General Overview](#general-overview)**
 * **[Generating the CSV](#generating-the-csv)** with `vault/create_fileset_csv.rb`
