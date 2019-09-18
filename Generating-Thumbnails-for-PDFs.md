@@ -2,8 +2,8 @@
 
 ## Cheatsheet (Jump to)
 * **[General Overview](#general-overview)**
-* **[Generating the CSV](#generating-the-csv)**
-* **[Generating Thumbnail Images](#generating-thumbnail-images)**
+* **[Generating the CSV](#generating-the-csv)** with `vault/create_fileset_csv.rb`
+* **[Generating Thumbnail Images](#generating-thumbnail-images)** with `vault/generic_thumbnails_script.rb`
 * **[Views Where Thumbnails Appear](#views-where-thumbnails-appear)**
 
 By default, Vault/Hyku uses the [Hydra Derivates gem](https://github.com/samvera/hydra-derivatives) and ImageMagick to generate PDF thumbnails (see [code here](https://github.com/samvera/hyrax/blob/5a9d1be16ee1a9150646384471992b03aab527a5/app/services/hyrax/file_set_derivatives_service.rb#L49)). This works fine for PDFs that contain only either text or image, but we often have PDFs that contain images and text (the latter is often produced with [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition)). The automatically generated thumbnails for this kind of PDF turn out black and white with just text and no images.
