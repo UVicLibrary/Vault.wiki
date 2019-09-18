@@ -53,3 +53,5 @@ The image on the left is what the "jump to" looks like in the edit box. The imag
 
 ## Notes for Developers
 These are notes about files and code for Vault's backend. (Feel free to ignore them if they're not relevant to you.)
+
+They contain things like file names and locations, or explanations of methods/scripts.
