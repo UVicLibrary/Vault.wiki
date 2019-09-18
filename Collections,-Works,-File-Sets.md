@@ -17,4 +17,4 @@ For all the items in a collection to be viewable, browseable, and searchable, al
 
 To avoid this issue, use the "Make Public" or "Make Private" button for a collection. This will set all its works and file sets to public.
 
-To find the button, go to **Dashboard > Collection > [Click a collection] > Make Public or Make Private **. This process can take a while so Vault will email you when it's finished.
+To find the button, go to **Dashboard > Collection > [Click a collection] > Make Public or Make Private**. This process can take a while so Vault will email you when it's finished.
