@@ -56,4 +56,4 @@ These are notes about files and code for Vault's backend. (Feel free to ignore t
 
 They contain things like file names and locations, or explanations of methods/scripts. File paths and names are enclosed in backticks (\`) so that, for example, I could direct you to `views/catalog/some_file_name`. It's assumed that you know where to find the model, controller, and view folders.
 
-Larger blocks of code are enclosed in 3 backticks with explanations that follow. In most cases, the code is Ruby but sometimes it's in JavaScript or HTML.
+Larger blocks of code are enclosed in 3 backticks with explanations that follow. In most cases, the code is Ruby, but sometimes it's in JavaScript or HTML.
