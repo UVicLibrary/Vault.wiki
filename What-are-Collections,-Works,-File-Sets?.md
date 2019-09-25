@@ -1,3 +1,5 @@
+## Definitions
+
 Vault organizes digital objects into 4 different categories:
 * **Works** are the main building blocks of a collection and the metadata (such as title, description, contributor) for a specific object is attached to a work.
 * **Collections** are groups of works. A single work can be a member of one or more collections. See the [Samvera Features Guide](https://samvera.github.io/collections-2.1.html) for more about working with collections.
