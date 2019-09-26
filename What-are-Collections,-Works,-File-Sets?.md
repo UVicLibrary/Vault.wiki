@@ -4,7 +4,7 @@ Vault organizes digital objects into 4 different categories:
 * **Works** are the main building blocks of a collection and the metadata (such as title, description, contributor) for a specific object is attached to a work.
 * **Collections** are groups of works. A single work can be a member of one or more collections. See the [Samvera Features Guide](https://samvera.github.io/collections-2.1.html) for more about working with collections.
 * **File Sets** are the digital objects themselves that can be downloaded by users. One work can have multiple file sets. For example, a work may have two different versions or editions where each version/edition gets its own file set but is associated with the same work.
-* **Admin Sets** are like collections in that they are groups of works, but they can only be accessed by administrators. An admin set also acts like a template for creating works with some pre-determined, default settings for release or visibility. See the [Samvera Features Guide](https://samvera.github.io/admin-sets-2.0.html) page on Admin Sets for more information.
+* **Admin Sets** are like collections in that they are groups of works but can only be accessed by administrators. An admin set also acts like a template for creating works with some pre-determined, default settings for release or visibility. See the [Samvera Features Guide](https://samvera.github.io/admin-sets-2.0.html) page on Admin Sets for more information.
 
 File sets are members of works, and works are members of collections.
 
