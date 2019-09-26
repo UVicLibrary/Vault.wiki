@@ -1,18 +1,18 @@
 ## Cheatsheet (Jump to)
+* **Make a Collection Public or Private** - Dashboard > Collection > [Click a collection] > Make Public or Make Private
 * Managing and Editing Permissions
 * Troubleshooting Visibility Problems
 
 Hyku/Vault generally has two settings in terms of visibility, **public** (viewable by anyone on the internet) and **private** (viewable only by those who have been given access).
 
-However, between those 2 options, you can also restrict access to people who
+However, you can also restrict access to people who
 * are affiliated with UVic
-* are specific individuals you invite by email
-* have a specific role within your site (e.g. admin, cataloguer) that is predetermined by Samvera.
-* are in a group that you have determined has access
+* you invite individually by email
+* have a specific role within your site, i.e. admin or cataloguer. You can (re)assign a user to a role at any time (see below).
 
 For all the items in a collection to be viewable, browseable, and searchable by public users, all its works and file sets must be public. Unintentionally leaving works or file sets private results in scenarios where public users can see the metadata for the collection/work but not the file itself.
 
-To avoid this issue, use the "Make Public" or "Make Private" button for a collection. This will set all its works and file sets to public.
+To avoid this issue, we recommend publishing items at the collection level using the "Make Public" or "Make Private" button. This will set all its works and file sets to public.
 
 To find the button, go to **Dashboard > Collection > [Click a collection] > Make Public or Make Private**. This process can take a while so Vault will email you when it's finished.
 
@@ -20,6 +20,11 @@ To find the button, go to **Dashboard > Collection > [Click a collection] > Make
 
 ## Managing and Editing Permissions
 
+### Roles vs. Groups
+In Hyku, only roles involve any change in permissions. You can organize users into groups, where each group has its own title and description, but adding or removing users from a group does not affect their access to a site.
 
+To assign a role to a user, go to **Dashboard > Manage Users > Edit Permissions**.
+
+Find a user by their email address and **click/select the role(s)** you would like to assign to them. **Click "Save changes."**
 
 ## Troubleshooting Visibility Problems
