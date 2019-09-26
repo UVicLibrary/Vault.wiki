@@ -20,13 +20,22 @@ To find the button, go to **Dashboard > Collection > [Click a collection] > Make
 
 ## Managing and Editing Permissions
 
-### Roles vs. Groups
-In Hyku, only roles involve any change in permissions. You can organize users into groups, where each group has its own title and description, but adding or removing users from a group does not affect their access to a site.
+### Roles (vs. Groups)
+In Hyku, only roles involve any change in permissions. You can organize users into groups, where each group has its own title and description, but adding or removing users from a group does not affect their access to a site. The two roles available are admin and cataloguer.
 
-There are two roles available:
-Admins | Cataloguers
----- | ----
-* can manage collections, works, file sets, and admin sets | * can manage collections, works, file sets, and admin sets
+**Note:** In the following table, "manage" means the ability to create, edit, and delete.
+<table>
+  <tr>
+    <th>Admins</th>
+    <th>Cataloguers</th>
+  </tr>
+  <tr>
+    <td> &#10004; manage collections, works, file sets, and admin sets</td>
+    <td> &#10004; manage collections, works, file sets, and admin sets</td>
+  </tr>
+    <td>&#10004; edit site options such as labels, masthead, content blocks</td>
+    <td>&#10060;</td>
+</table>
 
 To assign a role to a user, go to **Dashboard > Manage Users > Edit Permissions**.
 
