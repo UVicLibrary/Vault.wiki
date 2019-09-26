@@ -15,7 +15,7 @@ For more information about these categories, see the section on ["Definitions"](
 
 ## Visibility
 
-For all the items in a collection to be viewable, browseable, and searchable, all its works and file sets must be public. Unintentionally leaving works or file sets private results in scenarios where public users can see the metadata for the collection/work but not the file itself.
+For all the items in a collection to be viewable, browseable, and searchable by public users, all its works and file sets must be public. Unintentionally leaving works or file sets private results in scenarios where public users can see the metadata for the collection/work but not the file itself.
 
 To avoid this issue, use the "Make Public" or "Make Private" button for a collection. This will set all its works and file sets to public.
 
