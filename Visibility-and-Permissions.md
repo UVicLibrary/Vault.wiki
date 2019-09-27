@@ -10,7 +10,7 @@ However, you can also restrict access to people who
 * you invite individually by email
 * have a specific role within your site, i.e. admin or cataloguer. You can (re)assign a user to a role at any time (see below).
 
-For all the items in a collection to be viewable, browseable, and searchable by public users, all its works and file sets must be public. Unintentionally leaving works or file sets private results in scenarios where public users can see the metadata for the collection/work but not the file itself.
+For all the items in a collection to be viewable, browseable, and searchable by public users, all its works and file sets must be public. Unintentionally leaving works or file sets private results in scenarios where public users can see the metadata for the collection/work but not the file itself. Also, a collection or work must be public before it can be featured on the home page. See the [Featured Collections, Works, or Researchers](https://github.com/UVicLibrary/Vault/wiki/Featured-Collections,-Works,-or-Researchers) page for more about featuring items.
 
 To avoid this issue, we recommend publishing items at the collection level using the "Make Public" or "Make Private" button. This will set all its works and file sets to public.
 
@@ -53,4 +53,33 @@ Find a user by their email address and **click/select the role(s)** you would li
 
 ## Troubleshooting Visibility Problems
 
-If you're unable to see, search, or download an item as a public user (i.e. when logged out)
+If you're unable to see, search, or download an item as a public user (i.e. when logged out), double-check that the relevant collection, work, and file set are *all* set to public. Using the "Make Public" and "Make Private" buttons for a collection prevent this issue from happening.
+
+You can also refer to the table below describing visibility errors. Look along the "Result" column to find the description that best fits your situation, and then look at the rest of the row to determine which item (collection, work, or file set) needs to be made public.
+
+<table>
+  <tr>
+    <th></th>
+    <th>Collection</th>
+    <th>Work</th>
+    <th>File Set</th>
+    <th>Result</th>
+  </tr>
+  <tr>
+    <td>Is Visible?</td>
+    <td>&#10004;</td>
+    <td>&#10004;</td>
+    <td>&#10060;</td>
+    <td>You can see metadata at the collection and work levels, but the viewer either hangs while loading or displays an error.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>&#10004;</td>
+    <td>&#10004;</td>
+    <td>&#10060;</td>
+    <td>You can see metadata at the collection and work levels, but the viewer either hangs while loading or displays an error.</td>
+  </tr>
+  <tr>
+  </tr>
+</table>
+
