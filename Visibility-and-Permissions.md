@@ -1,7 +1,7 @@
 ## Cheatsheet (Jump to)
 * **Make a Collection Public or Private** - Dashboard > Collection > [Click a collection] > Make Public or Make Private
-* Managing and Editing Permissions
-* Troubleshooting Visibility Problems
+* [**Managing Permissions for Specific Users**](#managing-permissions-for-specific-users) - Dashboard > Manage Users > Edit Permissions button
+* [**Troubleshooting Visibility Problems**](#troubleshooting-visibility-problems)
 
 Hyku/Vault generally has two settings in terms of visibility, **public** (viewable by anyone on the internet) and **private** (viewable only by those who have been given access).
 
@@ -18,7 +18,7 @@ To find the button, go to **Dashboard > Collection > [Click a collection] > Make
 
 ![Toolbar for setting visibility of a collection](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/public_private_toolbar.png)
 
-## Managing and Editing Permissions
+## Managing Permissions for Specific Users
 
 ### Roles (vs. Groups)
 In Hyku, only roles involve any change in permissions. You can organize users into groups, where each group has its own title and description, but adding or removing users from a group does not affect their access to a site. The two roles available are admin and cataloguer.
