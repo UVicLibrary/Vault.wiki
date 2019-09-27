@@ -68,18 +68,23 @@ You can also refer to the table below describing visibility errors. Look along t
   <tr>
     <td>Is Visible?</td>
     <td>&#10004;</td>
-    <td>&#10004;</td>
     <td>&#10060;</td>
-    <td>You can see metadata at the collection and work levels, but the viewer either hangs while loading or displays an error.</td>
+    <td>&#10060;</td>
+    <td>You can visit the collection's page but it has 0 items.</td>
   </tr>
   <tr>
-    <td></td>
+    <td>Is Visible?</td>
     <td>&#10004;</td>
     <td>&#10004;</td>
     <td>&#10060;</td>
-    <td>You can see metadata at the collection and work levels, but the viewer either hangs while loading or displays an error.</td>
+    <td>You can visit the page for a collection and a work, but the viewer either hangs while loading or displays an error.</td>
   </tr>
   <tr>
+    <td>Is Visible?</td>
+    <td>&#10060;</td>
+    <td>&#10004;</td>
+    <td>&#10060;</td>
+    <td>You can see the work's page but not the collection's page. The collection doesn't appear on the home page's "All Collections" table. On the work's page, you can't view the file (viewer is loading forever or displays an error).</td>
   </tr>
 </table>
 
