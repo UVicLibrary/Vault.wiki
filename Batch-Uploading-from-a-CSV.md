@@ -1,7 +1,8 @@
 ## Cheatsheet (Jump to)
-* **[Download the Template](#download-the-template)** - Dashboard > Cdm Migrator (dropdown) > Csv Batch Uploader > template > [Save the template as a .csv file]
+* **[Download the Template](#download-the-template)** - Dashboard > Cdm Migrator (dropdown) > Csv Batch Uploader > template > [Save as a .csv file]
 * **[Filling out the CSV](#filling-out-the-csv)**
   * **[The URL Column (File Paths)](#the-url-column)**
+  * **[General Conventions](#general-conventions)**
 * **[Notes for Developers](#notes-for-developers)**
 
 ## Download the Template
@@ -48,3 +49,8 @@ If you *don't* have subfolders, then simply fill in the URL column with the full
 In the URL column for this file, I would type in the file path as `bears/black_bear.jpg`. (Note the forward slash as opposed to backslash.)
 
 Imagine if I was an ant living in the top-level folder. How would you tell me to find black_bear.jpg? You would say something like "go into the bears folder and get the file named black_bear.jpg." This is what we're telling Vault to do.
+
+### General Conventions
+
+### Notes for Developers
+
