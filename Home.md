@@ -1,6 +1,6 @@
 Welcome to the Wiki for Vault, an instance of Hyku at UVic Libraries!
 
-If you're completely new to Vault, we recommend you start with [What are Collections, Works, and File Sets?](https://github.com/UVicLibrary/Vault/wiki/What-are-Collections,-Works,-File-Sets%3F) or the [Hyku Duraspace Wiki](https://wiki.duraspace.org/display/hyku/Hyku+Documentation).
+If you're completely new to Vault, we suggest starting with [What are Collections, Works, and File Sets?](https://github.com/UVicLibrary/Vault/wiki/What-are-Collections,-Works,-File-Sets%3F). More general information about Hyku's features can be found in the [Hyku Duraspace Wiki](https://wiki.duraspace.org/display/hyku/Hyku+Documentation).
 
 You can
 * click on the sidebar to the right to explore the wiki or
