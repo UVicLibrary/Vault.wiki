@@ -33,8 +33,14 @@ In Hyku, only roles involve any change in permissions. You can organize users in
     <td> &#10004; manage collections, works, file sets, and admin sets</td>
     <td> &#10004; manage collections, works, file sets, and admin sets</td>
   </tr>
+  <tr>
     <td>&#10004; edit site options such as labels, masthead, content blocks</td>
-    <td>&#10060;</td>
+    <td>&#10060; edit site options</td>
+  </tr>
+  <tr>
+    <td>&#10004; manage roles or groups</td>
+    <td>&#10060; manage roles or groups</td>
+  </tr>
 </table>
 
 To assign a role to a user, go to **Dashboard > Manage Users > Edit Permissions**.
