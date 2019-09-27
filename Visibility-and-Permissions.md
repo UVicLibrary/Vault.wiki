@@ -43,8 +43,14 @@ In Hyku, only roles involve any change in permissions. You can organize users in
   </tr>
 </table>
 
+To see current users' roles, go to **Dashboard > Manage Users.**
+
 To assign a role to a user, go to **Dashboard > Manage Users > Edit Permissions**.
 
 Find a user by their email address and **click/select the role(s)** you would like to assign to them. **Click "Save changes."**
 
+![Screenshot of the manage users page](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/manage_users.jpg)
+
 ## Troubleshooting Visibility Problems
+
+If you're unable to see, search, or download an item as a public user (i.e. when logged out)
