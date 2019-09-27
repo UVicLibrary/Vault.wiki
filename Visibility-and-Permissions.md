@@ -1,6 +1,6 @@
 ## Cheatsheet (Jump to)
 * **Make a Collection Public or Private** - Dashboard > Collection > [Click a collection] > Make Public or Make Private
-* [**Managing Permissions for Specific Users**](#managing-permissions-for-specific-users) - Dashboard > Manage Users > Edit Permissions button
+* [**Managing Permissions for Specific Users**](#managing-permissions-for-specific-users) - Dashboard > Manage Users > Edit Permissions
 * [**Troubleshooting Visibility Problems**](#troubleshooting-visibility-problems)
 
 Hyku/Vault generally has two settings in terms of visibility, **public** (viewable by anyone on the internet) and **private** (viewable only by those who have been given access).
