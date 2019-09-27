@@ -1,6 +1,8 @@
 ## Cheatsheet (Jump to)
 * **[Download the Template](#download-the-template)** - Dashboard > Cdm Migrator (dropdown) > Csv Batch Uploader > template > [Save the template as a .csv file]
 * **[Filling out the CSV](#filling-out-the-csv)**
+  * **[The Url Column](#the-url-column)**
+* **[Notes for Developers](#notes-for-developers)**
 
 ## Download the Template
 Go to the **dashboard** and click on/expand the **Cdm Migrator dropdown**, then click **Csv Batch Uploader**. On this page, click the **template** link under the Save button.
@@ -14,4 +16,4 @@ A dialog box will pop up with options for downloading the file. Change the folde
 ## Filling out the CSV
 Vault is very particular about the format of its CSV. To ensure everything uploads the way you expect, follow the guidelines below.
 
-### The url column
+### The Url Column
