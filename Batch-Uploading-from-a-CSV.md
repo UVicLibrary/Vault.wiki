@@ -1,7 +1,7 @@
 ## Cheatsheet (Jump to)
 * **[Download the Template](#download-the-template)** - Dashboard > Cdm Migrator (dropdown) > Csv Batch Uploader > template > [Save the template as a .csv file]
 * **[Filling out the CSV](#filling-out-the-csv)**
-  * **[The URL Column](#the-url-column)**
+  * **[The URL Column (File Paths)](#the-url-column)**
 * **[Notes for Developers](#notes-for-developers)**
 
 ## Download the Template
@@ -39,3 +39,10 @@ For both systems...
 5. Delete the URL column and rename column B's heading to "url" (Note that url should be all lowercase).
 
 #### Items Not on Q Drive
+To prepare your files to be moved onto the Q Drive, they should all be contained in one folder. Within that folder, you can organize your items into subfolders if you like.
+
+If you *don't* have subfolders, then simply fill in the URL column with the full name of each file. If you *do* have subfolders, then you will fill that column with the path to each file, including subfolders along the way. For example, say I have a nested folder structure like so:
+
+![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/bear_file_path.png)
+
+In the URL column for this file, I would type in the file path as `bears/black_bear.jpg`. (Note the forward slash as opposed to backslash.)
