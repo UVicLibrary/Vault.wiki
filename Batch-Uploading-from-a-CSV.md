@@ -52,7 +52,7 @@ Imagine if I was an ant living in the top-level folder. How would you tell me to
 
 ### General Conventions
 
-### Notes for Developers
+## Notes for Developers
 Batch-uploading items to Vault sets off a chain reaction of Active Record Jobs. To see enqueued jobs, go to [vault.library.uvic.ca/sidekiq](http://vault.library.uvic.ca/sidekiq) and **click Busy**. If a job has failed, **click Retries** and you'll see the error message that prevented the upload.
 
-If an upload has failed, edit the CSV and try the upload again. In addition to restarting the server with `sudo systemctl restart httpd`, you'll also have to restart sidekiq with `sudo sidekiqctl stop` and then `sudo sidekiqctl start`.
+If an upload has failed, edit the CSV and try the upload again. In addition to restarting the server with `sudo systemctl restart httpd`, you'll also have to restart sidekiq with `sudo sidekiqctl stop` and then `sudo sidekiqctl start`. This will restart the job queue.
