@@ -36,6 +36,7 @@ end
 To use it, copy/paste and enter each line into the rails console with some changes:
 * Replace `"clippings_filesets.csv"` with the name of the CSV to be generated
 * Replace `clippings_works` with the name of an array containing all works in the collection. You can grab this through the rails console with the command `GenericWork.where(member_of_collection_ids_ssim: [Collection id])`
+* Copy/paste the script into the rails console
 
 ## Generating Thumbnail Images
 
