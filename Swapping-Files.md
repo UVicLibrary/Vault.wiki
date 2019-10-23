@@ -2,7 +2,9 @@
 
 * [Switching Versions Through the Interface](#switching-versions-through-the-interface) - Public view for a work > [File set name] > Versions tab > Upload a new version or revert**, or  
 Public view for a work > File set "Actions" dropdown > Versions tab > Upload a new version or revert
-* [Switching Versions in Bulk](#switching-versions-in-bulk) - 
+* [Switching Versions in Bulk](#switching-versions-in-bulk) - In the rails console, copy/paste the relevant scripts for each section
+  * [Generating the CSV](#generating-the-csv)
+  * [Running the Script](#running-the-script)
 
 Sometimes we need to swap files across an entire collection without changing the metadata. For example, we might need to swap non-linearized PDFs with linearized ("web-ready") PDFs.
 
@@ -26,7 +28,7 @@ There are two main steps:
 1. Create a CSV with file paths in one column and file set ids in another
 2. Run a script in the rails console 
 
-### Creating the CSV
+### Generating the CSV
 
 In the rails console, grab all works in a collection with `GenericWork.where(member_of_collection_ids_ssim: [Collection id])` and save them as an array variable (e.g. `clippings_works` for the BC Sessional Clippings).
 
