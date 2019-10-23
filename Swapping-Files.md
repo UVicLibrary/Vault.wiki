@@ -1,8 +1,8 @@
 ## Cheatsheet (Jump to)
 
-* **[Switching Versions Through the Interface](#switching-versions-through-the-interface)** - Public view for a work > [File set name] > Versions tab > Upload a new version or revert**, or  
+* **[Switching Versions Through the Interface](#switching-versions-through-the-interface)** - Public view for a work > [File set name] > Versions tab > Upload a new version or revert, or  
 Public view for a work > File set "Actions" dropdown > Versions tab > Upload a new version or revert
-* **[Switching Versions in Bulk](#switching-versions-in-bulk)** - In the rails console, copy/paste the relevant scripts for each section
+* **[Switching Versions in Bulk](#switching-versions-in-bulk)** (for Developers) - In the rails console, copy/paste the relevant scripts for each section
   * **[Generating the CSV](#generating-the-csv)**
   * **[Running the Script](#running-the-script)**
 
