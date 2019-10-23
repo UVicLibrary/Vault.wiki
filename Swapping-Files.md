@@ -16,11 +16,15 @@ Currently, this feature only works with files that are already on Q:Drive/the se
 
 Go to the **public view for a work** and scroll down to the list of file sets. Click on the **dropdown menu under "Actions" and click on "Versions."**
 
+![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/versions_dropdown.png)
+
 You'll be taken to the edit page for the selected file set. Here, you can see the version history under the "Restore Previous Version," along with the date and depositor/user for each version.
 
 To upload a new file, **click the "Choose file"** button and select a file from your computer, then **click "Upload New Version"** to save.
 
 If you want to revert to a previous version instead, **click on the bubble** of the version you want to revert to, and then **click "Save Revision"**.
+
+![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/versions_tab.png)
 
 ## Switching Versions in Bulk
 
