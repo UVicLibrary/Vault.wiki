@@ -1,14 +1,16 @@
 ## Cheatsheet (Jump to)
 
-* [Switching Versions Through the Interface](#switching-versions-through-the-interface) - Public view for a work > [File set name] > Versions tab > Upload a new version or revert**, or  
+* **[Switching Versions Through the Interface](#switching-versions-through-the-interface)** - Public view for a work > [File set name] > Versions tab > Upload a new version or revert**, or  
 Public view for a work > File set "Actions" dropdown > Versions tab > Upload a new version or revert
-* [Switching Versions in Bulk](#switching-versions-in-bulk) - In the rails console, copy/paste the relevant scripts for each section
-  * [Generating the CSV](#generating-the-csv)
-  * [Running the Script](#running-the-script)
+* **[Switching Versions in Bulk](#switching-versions-in-bulk)** - In the rails console, copy/paste the relevant scripts for each section
+  * **[Generating the CSV](#generating-the-csv)**
+  * **[Running the Script](#running-the-script)**
 
-Sometimes we need to swap files across an entire collection without changing the metadata. For example, we might need to swap non-linearized PDFs with linearized ("web-ready") PDFs.
+Sometimes we need to swap files across an entire collection without changing the metadata. For example, we might need to swap non-linearized PDFs with linearized ("web-ready") PDFs. We can do this manually through the interface, or in batches through the Rails console.
 
-We can do this manually through the interface, or in batches through the Rails console.
+After swapping, the file set will look like it hasn't changed (i.e. it will have the same title). But the viewer should now display the new file and, when you download it, will have the updated file name.
+
+Currently, this feature only works with files that are already on Q:Drive/the server and files that are not images.
 
 ## Switching Versions Through the Interface
 
@@ -21,8 +23,6 @@ To upload a new file, **click the "Choose file"** button and select a file from 
 If you want to revert to a previous version instead, **click on the bubble** of the version you want to revert to, and then **click "Save Revision"**.
 
 ## Switching Versions in Bulk
-
-**Note:** This only works with files that are already on Q:Drive/the server and files that are not images.
 
 There are two main steps:
 1. Create a CSV with file paths in one column and file set ids in another
