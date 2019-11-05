@@ -55,7 +55,7 @@ Find a user by their email address and **click/select the role(s)** you would li
 
 If you're unable to see, search, or download an item as a public user (i.e. when logged out), double-check that the relevant collection, work, and file set are *all* set to public. Using the "Make Public" and "Make Private" buttons for a collection prevent this issue from happening.
 
-You can also refer to the table below describing visibility errors. Look along the "Result" column to find the description that best fits your situation, and then look at the rest of the row to determine which item (collection, work, or file set) needs to be made public.
+You can also refer to the table below describing visibility errors, which refers to what a *public user* can or cannot see. Look along the "Result" column to find the description that best fits your situation, and then look at the rest of the row to determine which item (collection, work, or file set) needs to be made public.
 
 <table>
   <tr>
