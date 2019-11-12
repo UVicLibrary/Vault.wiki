@@ -47,7 +47,7 @@ These partials are in views/hyrax/homepage
 * `_list_works` and `list_collections` are rendered by `_works_table` and `_collections_table` respectively
 
 ### How Vault determines which button to show (Feature/Unfeature)
-To change the max number of featured works or collections, look in `app/models/featured_work.rb` or `app/models/featured_collection.rb`. The limit is defined at the top as `FEATURE_LIMIT`. The view with the feature/unfeature button is `views/hyrax/dashboard/`collections or works`/_show_actions`.
+To change the max number of featured works or collections, look in `app/models/featured_work.rb` or `app/models/featured_collection.rb`. The limit is defined at the top as `FEATURE_LIMIT`. The view with the feature/unfeature button is `views/hyrax/dashboard/collections` or `works/_show_actions`.
 
 ``` html
 <% if @presenter.collection_featurable? && can?(:create, FeaturedCollection) %>
