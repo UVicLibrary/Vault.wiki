@@ -86,13 +86,22 @@ All the following views are partials.
 In `views/catalog`
 * `index_gallery`
 * `index_masonry`
-* `index_slideshow`  
+* `index_slideshow`
+* `thumbnail_list_default`  
 
 In `views/collections`
 * `list_works`
-* `show_document_list_row`  
+* `show_document_list_row`   
 
-In `hyrax/base`
-* `member`
+In `views/hyrax/base`
+* `member`  
+
+In `views/hyrax/homepage`
+* `featured_fields`
+* `list_works`  
+
+In `views/dashboard`
+* `/collections/show_document_list_row`
+* `/works/list_works`
 
 
