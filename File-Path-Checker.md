@@ -7,7 +7,7 @@ To use the file path checker, click on **Cdm Migrator** in the Dashboard sidebar
 
 ![dashboard sidebar with cdm migrator expanded](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/path_checker_sidebar.png)
 
-Then simply upload your CSV file via the "Choose file" button in the image below. The file path checker will generate a table with the line numbers and file paths that are empty.
+Then simply upload your CSV file via the **"Choose file"** button in the image below and **click Check CSV**. The file path checker will generate a table with the line numbers and file paths that are empty.
 
 ![file path checker table of empty paths](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/bad_file_paths.png)
 
