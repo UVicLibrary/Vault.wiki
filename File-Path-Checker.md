@@ -11,6 +11,6 @@ Then simply upload your CSV file via the **"Choose file"** button in the image b
 
 ![file path checker table of empty paths](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/bad_file_paths.png)
 
-If all the file paths are valid, the file path checker will refresh with the message below.
+If all file paths are valid, the file path checker will refresh with the message below.
 
 ![Success message: All file paths are valid](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/valid_file_paths.png)
