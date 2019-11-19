@@ -42,7 +42,7 @@ The user submits/uploads a CSV via a `file_field_tag`, which triggers `file_path
 ```
 The file path checker reads each row in the url column and checks for a corresponding file in our mounted Q:Drive (the url on the spreadsheet differs from the actual server location of the file). If a file doesn't exist at that path, the checker will push a key/value pair to a hash `@path_list`, where the key is a row number and the value is the file path.
 
-The checker then refreshes the page and renders the `_path_list` partial, which contains a table rendering each key/value pair as a row in a nice, human-readable table.
+The checker then refreshes the page and renders the `_path_list` partial, which renders each key/value pair as a row in a nice, human-readable table.
 
 ```html.erb
         <% @path_list.each do |line, path| %>
