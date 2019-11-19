@@ -17,7 +17,7 @@ If all file paths are valid, the file path checker will refresh with the message
 ![Success message: All file paths are valid](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/valid_file_paths.png)
 
 ## Notes for Developers
-The file path checker is fairly simple and made up of 3 files (excluding `routes`):
+The file path checker is fairly simple and made up of 4 files (excluding `routes`):
   * `controllers/file_path_checker_controller`
   * `views/file_path_checker/_path_list`
   * `views/file_path_checker/upload`
