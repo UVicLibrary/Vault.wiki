@@ -5,7 +5,7 @@
 * **[Notes for Developers](#notes-for-developers)**
   * **[How Thumbnails Normally Get Rendered](#how-thumbnails-normally-get-rendered)**
   * **[How to Change How Thumbnails Get Rendered](#how-to-change-how-thumbnails-get-rendered)**
-  * **[Every file involved](#every-file-involved)**
+  * **[Every File Involved](#every-file-involved)**
 
 Sometimes we may want to upload our own thumbnail for a collection instead of choosing the thumbnail of a work in that collection. Rather than create a new work just for the thumbnail, we can upload an image of our own choosing.
 
@@ -104,3 +104,5 @@ You can see the end result in Solr:
 ![Solr record showing updated thumbnail_path_ss field](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/coll_uploaded_thumbnail_path.png)
 
 ### Every File Involved
+Here is a list of all the files I modified:
+* ...
