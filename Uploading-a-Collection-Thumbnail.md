@@ -1,12 +1,14 @@
 ## Cheatsheet (Jump to)
-* **Dashboard > Collection page > Edit Collection > Scroll down to bottom of page**
-* **[Notes for Developers](#notes-for-developers)
+* **Dashboard > Collection page > Edit Collection > Scroll down to thumbnail options**
+* **[Notes for Developers](#notes-for-developers)**
+  * **[How Thumbnails Normally Get Rendered](#how-thumbnails-normally-get-rendered)**
+  * **[How to Change How Thumbnails Get Rendered](#how-to-change-how-thumbnails-get-rendered)**
 
 Sometimes we may want to upload our own thumbnail for a collection instead of choosing the thumbnail of a work in that collection. Rather than create a new work just for the thumbnail, we can upload an image of our own choosing.
 
 To do so, go to the edit collection page for your collection by clicking **Dashboard > Collection page > Edit Collection**.
 
-![The edit interface for a collection]()
+![The interface for editing thumbnails](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/thumbnail_menu.png)
 
 Under the **Upload a Thumbnail** heading, you can see the current image being used for the thumbnail if there is one. To replace an old thumbnail or add a new thumbnail, click the **Chose file button** and select an image from your computer.
 
@@ -16,6 +18,70 @@ For best results, we recommend choosing an image that is at least 500 pixels wid
 
 A smaller version is used for the collection thumbnails you see on the home page under "All Collections," as well as the **Dashboard > Collections** page.
 
-![The "All Collections" tab in the dashboard]()
+![The "All Collections" tab in the dashboard](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/dashboard_collections.png)
 
 ## Notes for Developers
+
+### How Thumbnails Normally Get Rendered
+
+By default, Hyrax gets the thumbnail path via the indexed field in Solr, `thumbnail_path_ss` (see [here](https://github.com/samvera/hyrax/wiki/How-Thumbnails-Get-rendered)). Hyrax creates an Indexer object based on the model or class of the object it's indexing (e.g. a collection).  
+
+In [`hyrax/app/services/hyrax/indexes_thumbnails.rb`](https://github.com/samvera/hyrax/blob/master/app/services/hyrax/indexes_thumbnails.rb), we see:
+
+ ```ruby
+    # Write the thumbnail paths into the solr_document
+    # @param [Hash] solr_document the solr document to add the field to
+    def index_thumbnails(solr_document)
+      solr_document[thumbnail_field] = thumbnail_path
+    end
+
+    # Returns the value for the thumbnail path to put into the solr document
+    def thumbnail_path
+      self.class.thumbnail_path_service.call(object)
+    end
+```
+`thumbnail_path` in turn calls the appropriate indexing service. For a collection, this calls [`services/hyrax/collection_thumbnail_path_service`](https://github.com/samvera/hyrax/blob/master/app/services/hyrax/collection_thumbnail_path_service.rb), which extends [`services/hyrax/thumbnail_path_service`](https://github.com/samvera/hyrax/blob/master/app/services/hyrax/thumbnail_path_service.rb).
+
+The behaviour we're interested in is defined in `thumbnail_path_service`, where it finally calls the appropriate download/derivative path for a fileset.
+```ruby
+        # @return the network path to the thumbnail
+        # @param [FileSet] thumbnail the object that is the thumbnail
+        def thumbnail_path(thumbnail)
+          Hyrax::Engine.routes.url_helpers.download_path(thumbnail.id,
+                                                         file: 'thumbnail')
+        end
+```
+
+### How to Change How Thumbnails Get Rendered
+In `controllers/hyrax/dashboard/collections_controller`, I added the ability to save 3 files in `public/uploaded_collection_thumbnails/[insert collection id here]`:
+1. The original file with its original filename (used to display the current thumbnail in the edit interface)
+2. A thumbnail derivative (150x300px) named `[collection id]_thumbnail.jpg`
+3. A feature card derivative (500x900px) named `[collection id]_card.jpg`
+
+When Vault goes to index the image, it will hit `services/hyrax/indexes_thumbnails`, which I modified like this:
+```ruby
+    # Check if there is an uploaded thumbnail for a collection
+    def uploaded_thumbnail?(solr_document_id)
+      File.exist?("#{Rails.root.to_s}/public/uploaded_collection_thumbnails/#{solr_document_id}/#{solr_document_id}_thumbnail.jpg")
+    end
+
+    # Returns the value for the thumbnail path to put into the solr document
+    def thumbnail_path
+      if self.object.class == Collection && uploaded_thumbnail?(self.object.id)
+        UploadedCollectionThumbnailPathService.call(object)
+      else
+        self.class.thumbnail_path_service.call(object)
+      end
+    end
+```
+And then I created `services/uploaded_collection_thumbnail_path_service:
+```ruby
+class UploadedCollectionThumbnailPathService < Hyrax::ThumbnailPathService
+  class << self
+    # @param [Collection] object to get the thumbnail path for an uploaded image
+    def call(object)
+      "/uploaded_collection_thumbnails/#{object.id}/#{object.id}_thumbnail.jpg"
+    end
+  end
+end
+```
