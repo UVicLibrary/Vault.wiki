@@ -74,7 +74,7 @@ When Vault goes to index the image, it will hit `services/hyrax/indexes_thumbnai
       end
     end
 ```
-And then I created `services/uploaded_collection_thumbnail_path_service:
+And then I created `services/uploaded_collection_thumbnail_path_service`:
 ```ruby
 class UploadedCollectionThumbnailPathService < Hyrax::ThumbnailPathService
   class << self
@@ -85,3 +85,5 @@ class UploadedCollectionThumbnailPathService < Hyrax::ThumbnailPathService
   end
 end
 ```
+You can see the end result in Solr:
+![Solr record showing updated thumbnail_path_ss field](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/coll_uploaded_thumbnail_path.png)
