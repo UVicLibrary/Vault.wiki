@@ -1,8 +1,11 @@
 ## Cheatsheet (Jump to)
-* **Dashboard > Collection page > Edit Collection > Scroll down to thumbnail options**
+* **Upload/Change Thumbnail:** Dashboard > [Select a Collection] > Collection page > Edit Collection > Scroll down to thumbnail options
+* **Remove/Delete an Uploaded Thumbnail**: Dashboard > [Select a Collection] > Edit Collection > thumbnail options > Clear Upload button
+* [**Which Thumbnail Takes Precedence?**](#which-thumbnail-takes-precedence?)
 * **[Notes for Developers](#notes-for-developers)**
   * **[How Thumbnails Normally Get Rendered](#how-thumbnails-normally-get-rendered)**
   * **[How to Change How Thumbnails Get Rendered](#how-to-change-how-thumbnails-get-rendered)**
+  * **[Every file involved](#every-file-involved)**
 
 Sometimes we may want to upload our own thumbnail for a collection instead of choosing the thumbnail of a work in that collection. Rather than create a new work just for the thumbnail, we can upload an image of our own choosing.
 
@@ -18,7 +21,19 @@ For best results, we recommend choosing an image that is at least 500 pixels wid
 
 A smaller version is used for the collection thumbnails you see on the home page under "All Collections," as well as the **Dashboard > Collections** page.
 
-![The "All Collections" tab in the dashboard](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/dashboard_collections.png)
+![The "All Collections" tab in the dashboard](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/dashboard_collections.png)  
+
+## Which Thumbnail Does Vault Choose?
+
+If I select a thumbnail from the collection *and* upload a thumbnail, which one will Vault use? The answer is the uploaded thumbnail. Here is a list, in descending order, of which thumbnail Vault will use if it exists:
+
+1. An uploaded thumbnail
+2. A thumbnail selected from the collection
+3. The placeholder icon (used when no thumbnail has been selected)
+
+In the situation above, if I wanted Vault to use the thumbnail from the collection, I would have to remove an uploaded thumbnail by clicking on the red **Clear upload** button on the **Edit Collection page** (see below).
+
+![the clear upload button](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/clear_upload.png)
 
 ## Notes for Developers
 
@@ -87,3 +102,5 @@ end
 ```
 You can see the end result in Solr:
 ![Solr record showing updated thumbnail_path_ss field](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/coll_uploaded_thumbnail_path.png)
+
+### Every File Involved
