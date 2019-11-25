@@ -1,7 +1,7 @@
 ## Cheatsheet (Jump to)
 * **Upload/Change Thumbnail:** Dashboard > [Select a Collection] > Collection page > Edit Collection > Scroll down to thumbnail options
 * **Remove/Delete an Uploaded Thumbnail**: Dashboard > [Select a Collection] > Edit Collection > thumbnail options > Clear Upload button
-* [**Which Thumbnail Takes Precedence?**](#which-thumbnail-takes-precedence?)
+* [**Which Thumbnail does Vault Display?**](#which-thumbnail-does-vault-display?)
 * **[Notes for Developers](#notes-for-developers)**
   * **[How Thumbnails Normally Get Rendered](#how-thumbnails-normally-get-rendered)**
   * **[How to Change How Thumbnails Get Rendered](#how-to-change-how-thumbnails-get-rendered)**
@@ -23,7 +23,7 @@ A smaller version is used for the collection thumbnails you see on the home page
 
 ![The "All Collections" tab in the dashboard](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/dashboard_collections.png)  
 
-## Which Thumbnail Does Vault Choose?
+## Which Thumbnail Does Vault Display?
 
 If I select a thumbnail from the collection *and* upload a thumbnail, which one will Vault use? The answer is the uploaded thumbnail. Here is a list, in descending order, of which thumbnail Vault will use if it exists:
 
@@ -105,4 +105,14 @@ You can see the end result in Solr:
 
 ### Every File Involved
 Here is a list of all the files I modified:
-* ...
+* `controllers/hyrax/dashboard/collections_controller`
+  * modified both `#edit` and `#update`
+  * added a new method, `delete_uploaded_thumbnail`, that deletes the thumbnail when the Clear upload button is clicked. It deletes the old thumbnail if a user adds a new one.
+* `config/routes`: the delete thumbnail path
+* In `views/hyrax/dashboard/collections`
+  * `delete_uploaded_thumbnail.js.erb`
+  * `_current_thumbnail.html.erb`
+  * `_form.html.erb`
+* `assets/stylesheets/custom.css`
+* `services/uploaded_collection_thumbnail_path_service`
+* `services/hyrax/indexes_thumbnails`
