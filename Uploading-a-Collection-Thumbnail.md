@@ -116,3 +116,4 @@ Here is a list of all the files I modified:
 * `assets/stylesheets/custom.css`
 * `services/uploaded_collection_thumbnail_path_service`
 * `services/hyrax/indexes_thumbnails`
+* `views/hyrax/homepage/_home_content.html.erb` to handle new path for a card for a featured collection
