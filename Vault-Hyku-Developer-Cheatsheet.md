@@ -16,20 +16,20 @@
 ***
 
 ## General Navigation or Command Line
-**Start the rails console for vault.library.uvic.ca**
+#### Start the rails console for vault.library.uvic.ca
 * log in as sufia
 * cd into `home/sufia/vault`
 ```bash
 rails c -e production
 AccountElevator.switch! "vault.library.uvic.ca"
 ```
-**Restart the server (i.e. Apache)**
+#### Restart the server (i.e. Apache)
 * pushes changes into production. `sudo systemctl restart httpd`
 * remember to also exit and restart the rails console!
 
-**Change the permissions or ownership of a file or folder (recursively)**
+#### Change the permissions or ownership of a file or folder (recursively)
 
-**Clear the rails console**
+#### Clear the rails console
 * Press `cntrl + l`
 
 **Search recursively for a string (of text) in a directory or file**
@@ -41,20 +41,20 @@ grep -rnw path/to/dir -e "search text"
 
 ## Find [. . .] , given a [. . . ]
 
-**Find the corresponding solr document, given a collection, work, or file set**
+#### Find the corresponding solr document, given a collection, work, or file set
 * where object is the Collection, GenericWork, or FileSet object:
 `SolrDocument.find(object.id)`
 
-**Find all works in a collection, given that collection's ID**
+#### Find all works in a collection, given that collection's ID**
 ```ruby
 GenericWork.where(member_of_collection_ids_ssim: collection_id)
 ```
 
-**Find an array of *all* collection IDs that a work is in, given that work's ID**
+#### Find an array of *all* collection IDs that a work is in, given that work's ID
 
-**Find *the first* collection (or its id) that a work is in, given that work's ID**
+#### Find *the first* collection (or its id) that a work is in, given that work's ID
 
 ## Create a Sample or Test Object
 
-**Create a new work show presenter with admin privileges**
+#### Create a new work show presenter with admin privileges
 
