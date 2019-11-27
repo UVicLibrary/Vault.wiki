@@ -6,7 +6,7 @@ rails c -e production
 AccountElevator.switch! "vault.library.uvic.ca"
 ```
 
-**Find the solr document attached to a collection, generic work, or file set**
+**Find the solr document attached to a collection, work, or file set**
 * where object is the Collection, GenericWork, or FileSet object:
 `SolrDocument.find(object.id)`
 
