@@ -12,7 +12,6 @@ AccountElevator.switch! "vault.library.uvic.ca"
 
 **Find all works in a collection**
 ```ruby
-collection_id = Collection.find(id).id
 GenericWork.where(member_of_collection_ids_ssim: collection_id)
 ```
 
