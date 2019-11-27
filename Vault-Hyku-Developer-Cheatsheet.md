@@ -1,3 +1,4 @@
+## General Navigation or Command Line
 **Start the rails console for vault.library.uvic.ca**
 * log in as sufia
 * cd into `home/sufia/vault`
@@ -8,30 +9,32 @@ AccountElevator.switch! "vault.library.uvic.ca"
 **Restart the server (i.e. Apache)**
 * pushes changes into production. `sudo systemctl restart httpd`
 * remember to also exit and restart the rails console!
+**Change the permissions or ownership of a file or folder (recursively)**
 
-**Search a directory recursively for a string of text**
+**Clear the rails console**
+* Press `cntrl + l`
+
+## Searching for Something...
+
+**Search recursively for a string (of text) in a directory or file**
 * recursive = search that directory and all the directories and files it contains
 * searches file names as well as the text within those files
 ```bash
 grep -rnw path/to/dir -e "search text"
 ```
-**Change the permissions or ownership of a file**
-
-**Clear the rails console**
-* Press `cntrl + l`
 
 **Find the solr document attached to a collection, work, or file set**
 * where object is the Collection, GenericWork, or FileSet object:
 `SolrDocument.find(object.id)`
 
-**Find all works in a collection**
+**Find all works, given a collection ID**
 ```ruby
 GenericWork.where(member_of_collection_ids_ssim: collection_id)
 ```
 
-**Find *all* collections a work is in**
+**Find *all* collections a work is in, given a work ID**
 
-**Find *the first* collection a work is in**
+**Find *the first* collection a work is in, given a work ID**
 
 **Create a new work show presenter with admin privileges**
 
