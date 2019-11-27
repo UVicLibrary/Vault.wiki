@@ -21,7 +21,7 @@ AccountElevator.switch! "vault.library.uvic.ca"
 grep -rnw path/to/dir -e "search text"
 ```
 
-## I want . . . , given a . . . 
+## Find [. . .] , given a [. . . ]
 
 **Find the solr document attached to a collection, work, or file set**
 * where object is the Collection, GenericWork, or FileSet object:
