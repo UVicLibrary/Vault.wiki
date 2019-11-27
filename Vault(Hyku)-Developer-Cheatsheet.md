@@ -26,3 +26,5 @@ GenericWork.where(member_of_collection_ids_ssim: collection_id)
 ```bash
 grep -rnw path/to/dir -e "search text"
 ```
+
+**Create a new work show presenter with admin privileges**
