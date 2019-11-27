@@ -14,14 +14,14 @@ AccountElevator.switch! "vault.library.uvic.ca"
 **Clear the rails console**
 * Press `cntrl + l`
 
-## Searching for Something...
-
 **Search recursively for a string (of text) in a directory or file**
 * recursive = search that directory and all the directories and files it contains
 * searches file names as well as the text within those files
 ```bash
 grep -rnw path/to/dir -e "search text"
 ```
+
+## I want . . . , given a . . . 
 
 **Find the solr document attached to a collection, work, or file set**
 * where object is the Collection, GenericWork, or FileSet object:
