@@ -1,3 +1,19 @@
+## Quick Links
+#### General Navigation or Command Line
+  * Start the rails console for vault.library.uvic.ca
+  * Restart the server (i.e. Apache)
+  * Clear the rails console
+  * Search recursively for a string (of text) in a directory or file
+#### Find [. . .] , given a [. . . ]
+  * Find the corresponding solr document, given a collection, work, or file set
+  * Find all works in a collection, given that collection's ID
+  * Find *all* collections a work is in, given that work's ID
+#### Create a Sample or Test Object
+#### The Solr Admin Panel
+  
+
+***
+
 ## General Navigation or Command Line
 **Start the rails console for vault.library.uvic.ca**
 * log in as sufia
@@ -27,16 +43,16 @@ grep -rnw path/to/dir -e "search text"
 * where object is the Collection, GenericWork, or FileSet object:
 `SolrDocument.find(object.id)`
 
-**Find all works, given a collection ID**
+**Find all works in a collection, given that collection's ID**
 ```ruby
 GenericWork.where(member_of_collection_ids_ssim: collection_id)
 ```
 
-**Find *all* collections a work is in, given a work ID**
+**Find an array of *all* collection IDs that a work is in, given that work's ID**
 
-**Find *the first* collection a work is in, given a work ID**
+**Find *the first* collection (or its id) that a work is in, given that work's ID**
 
-## Create a Test Object
+## Create a Sample or Test Object
 
 **Create a new work show presenter with admin privileges**
 
