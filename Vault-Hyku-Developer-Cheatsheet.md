@@ -7,7 +7,7 @@ AccountElevator.switch! "vault.library.uvic.ca"
 ```
 **Restart the server (i.e. Apache)**
 * pushes changes into production. `sudo systemctl restart httpd`
-* Remember to also exit and restart the rails console!
+* remember to also exit and restart the rails console!
 
 **Search a directory recursively for a string of text**
 * recursive = search that directory and all the directories and files it contains
