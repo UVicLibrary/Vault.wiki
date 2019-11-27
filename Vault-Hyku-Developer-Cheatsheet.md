@@ -23,7 +23,7 @@ grep -rnw path/to/dir -e "search text"
 
 ## Find [. . .] , given a [. . . ]
 
-**Find the solr document attached to a collection, work, or file set**
+**Find the corresponding solr document, given a collection, work, or file set**
 * where object is the Collection, GenericWork, or FileSet object:
 `SolrDocument.find(object.id)`
 
