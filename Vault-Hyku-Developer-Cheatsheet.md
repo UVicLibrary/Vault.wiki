@@ -1,7 +1,7 @@
 ## Quick Links
 #### General Navigation or Command Line
-  * [Start the rails console for vault.library.uvic.ca](#start-the-rails-console-for-vault.library.uvic.ca)
-  * [Restart the server (i.e. Apache)](#restart-the-server-i.e.-apache)
+  * [Start the rails console for vault.library.uvic.ca](#start-the-rails-console-for-vaultlibraryuvicca)
+  * [Restart the server (i.e. Apache)](#restart-the-server-ie-apache)
   * Change the permissions or ownership of a file or folder (recursively)
   * Clear the rails console
   * Search recursively for a string (of text) in a directory or file
