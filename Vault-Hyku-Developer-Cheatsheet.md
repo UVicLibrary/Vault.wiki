@@ -32,7 +32,7 @@ AccountElevator.switch! "vault.library.uvic.ca"
 #### Clear the rails console
 * Press `cntrl + l`
 
-**Search recursively for a string (of text) in a directory or file**
+#### Search recursively for a string (of text) in a directory or file
 * recursive = search that directory and all the directories and files it contains
 * searches file names as well as the text within those files
 ```bash
@@ -45,7 +45,7 @@ grep -rnw path/to/dir -e "search text"
 * where object is the Collection, GenericWork, or FileSet object:
 `SolrDocument.find(object.id)`
 
-#### Find all works in a collection, given that collection's ID**
+#### Find all works in a collection, given that collection's ID
 ```ruby
 GenericWork.where(member_of_collection_ids_ssim: collection_id)
 ```
