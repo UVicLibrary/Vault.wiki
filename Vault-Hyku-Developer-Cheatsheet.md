@@ -6,7 +6,7 @@
   * [Clear the rails console](#clear-the-rails-console)
   * [Search recursively for a string (of text) in a directory or file](#search-recursively-for-a-string-of-text-in-a-directory-or-file)
 #### Find [. . .] , given a [. . . ]
-  * (Find the corresponding solr document, given a collection, work, or file set)[#find-the-corresponding-solr-document-given-a-collection-work-or-file-set]
+  * [Find the corresponding solr document, given a collection, work, or file set](#find-the-corresponding-solr-document-given-a-collection-work-or-file-set)
   * [Find all works in a collection, given that collection's ID](#Find-all-works-in-a-collection-given-that-collections-ID)
   * [Find *all* collections a work is in, given that work's ID](#Find-all-collections-a-work-is-in-given-that-works-ID)
 #### Create a Sample or Test Object
