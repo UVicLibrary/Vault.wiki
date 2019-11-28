@@ -24,7 +24,8 @@ rails c -e production
 AccountElevator.switch! "vault.library.uvic.ca"
 ```
 #### Restart the server (i.e. Apache)
-* pushes changes into production. `sudo systemctl restart httpd`
+* `sudo systemctl restart httpd`
+* pushes changes into production
 * remember to also exit and restart the rails console!
 
 #### Change the permissions or ownership of a file or folder (recursively)
