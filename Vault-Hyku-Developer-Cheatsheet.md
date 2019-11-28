@@ -2,13 +2,13 @@
 #### General Navigation or Command Line
   * [Start the rails console for vault.library.uvic.ca](#start-the-rails-console-for-vaultlibraryuvicca)
   * [Restart the server (i.e. Apache)](#restart-the-server-ie-apache)
-  * Change the permissions or ownership of a file or folder (recursively)
-  * Clear the rails console
-  * Search recursively for a string (of text) in a directory or file
+  * [Change the permissions or ownership of a file or folder (recursively)](#change-the-permissions-or-ownership-of-a-file-or-folder)
+  * [Clear the rails console](#clear-the-rails-console)
+  * [Search recursively for a string (of text) in a directory or file](#search-recursively-for-a-string-of-text-in-a-directory-or-file)
 #### Find [. . .] , given a [. . . ]
-  * Find the corresponding solr document, given a collection, work, or file set
-  * Find all works in a collection, given that collection's ID
-  * Find *all* collections a work is in, given that work's ID
+  * (Find the corresponding solr document, given a collection, work, or file set)[#find-the-corresponding-solr-document-given-a-collection-work-or-file-set]
+  * [Find all works in a collection, given that collection's ID](#Find-all-works-in-a-collection-given-that-collections-ID)
+  * [Find *all* collections a work is in, given that work's ID](#Find-all-collections-a-work-is-in-given-that-works-ID)
 #### Create a Sample or Test Object
 #### The Solr Admin Panel
   
