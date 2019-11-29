@@ -57,12 +57,18 @@ GenericWork.where(member_of_collection_ids_ssim: collection_id)
 
 #### Find an array of *all* collection IDs that a work is in, given that work's ID
 
-#### Find *the first* collection (or its id) that a work is in, given that work's ID
+#### Find *the first* collection ID that a work is in, given that work's ID
 
 ## Create a Sample or Test Object
+Every collection/work/file set presenter needs two parameters:
+  1. a `solr_document`
+  2. a current_ability (we'll set this to admin)
 
-#### collection presenter with admin privileges
+#### Collection presenter with admin privileges
+`Hyrax::CollectionPresenter.new(solr_document, "admin")`
 
-#### work show presenter with admin privileges
+#### Work show presenter with admin privileges
+`Hyrax::WorkShowPresenter.new(solr_document, "admin")`
 
-#### file set presenter with admin privileges
+#### File set presenter with admin privileges
+`Hyrax::FileSetPresenter.new(solr_document, "admin")`
