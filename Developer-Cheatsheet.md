@@ -31,6 +31,7 @@ AccountElevator.switch! "vault.library.uvic.ca"
 * `sudo systemctl restart httpd`
 * pushes changes into production
 * remember to also exit and restart the rails console!
+* if a job is running, remember to restart sidekiq too
 
 #### Change the permissions or ownership of a file or folder (recursively)
 
