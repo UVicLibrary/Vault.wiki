@@ -8,7 +8,6 @@
 #### Find [. . .] , given a [. . . ]
   * [Find the corresponding solr document, given a collection, work, or file set](#find-the-corresponding-solr-document-given-a-collection-work-or-file-set)
   * [Find all works in a collection, given that collection's ID](#Find-all-works-in-a-collection-given-that-collections-ID)
-  * [Find *all* collections a work is in, given that work's ID](#Find-all-collections-a-work-is-in-given-that-works-ID)
 #### Create a Sample or Test Object
   * [collection presenter with admin privileges](#collection-presenter-with-admin-privileges)
   * [work show presenter with admin privileges](#work-show-presenter-with-admin-privileges)
@@ -16,6 +15,7 @@
 #### The Solr Admin Panel
   * Finding a document by ID
   * Limiting results by model (collection, work, file set)
+  * Updating or posting information
 
 ***
 
@@ -51,13 +51,11 @@ grep -rnw path/to/dir -e "search text"
 `SolrDocument.find(object.id)`
 
 #### Find all works in a collection, given that collection's ID
-```ruby
-GenericWork.where(member_of_collection_ids_ssim: collection_id)
-```
+`GenericWork.where(member_of_collection_ids_ssim: collection_id)`
 
-#### Find an array of *all* collection IDs that a work is in, given that work's ID
+#### Find an array of *all* collection IDs that a work is in, given that work
+`GenericWork.member_of_collection_ids`
 
-#### Find *the first* collection ID that a work is in, given that work's ID
 
 ## Create a Sample or Test Object
 Every collection/work/file set presenter needs two parameters:
@@ -72,3 +70,11 @@ Every collection/work/file set presenter needs two parameters:
 
 #### File set presenter with admin privileges
 `Hyrax::FileSetPresenter.new(solr_document, "admin")`
+
+## The Solr Admin Panel
+
+#### Finding a document by ID
+
+#### Limiting results by model (collection, work, file set)
+
+#### Updating or posting information
