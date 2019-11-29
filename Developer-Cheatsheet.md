@@ -61,7 +61,7 @@ GenericWork.where(member_of_collection_ids_ssim: collection_id)
 
 ## Create a Sample or Test Object
 Every collection/work/file set presenter needs two parameters:
-  1. a `solr_document`
+  1. a `solr_document`, which you can [find like this](#find-the-corresponding-solr-document-given-a-collection-work-or-file-set)
   2. a current_ability (we'll set this to admin)
 
 #### Collection presenter with admin privileges
