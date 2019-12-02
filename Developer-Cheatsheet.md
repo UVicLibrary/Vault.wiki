@@ -19,7 +19,7 @@
 
 ***
 
-## General Navigation or Command Line
+## General Navigation (Command Line)
 #### Start the rails console for vault.library.uvic.ca
 * log in as sufia
 * cd into `home/sufia/vault`
@@ -34,6 +34,10 @@ AccountElevator.switch! "vault.library.uvic.ca"
 * if a job is running, remember to restart sidekiq too
 
 #### Change the permissions or ownership of a file or folder (recursively)
+* Change ownership: `sudo chown [username] [file name or path] -R`
+* Change group writing permissions (when logged in as the eponymous user of a group): `sudo chmod g+w [file name or path] -R`
+* See who a group's members are: `groups [groupname]`
+ 
 
 #### Clear the rails console
 * Press `cntrl + l`
