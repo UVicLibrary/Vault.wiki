@@ -28,7 +28,7 @@ Uploading an item triggers the Create Derivatives job, which in turn triggers a 
         extract_full_text(filename, uri)
       end
 ```
-We swap out the call with our own thumbnail generation method, which uses the *CombinePDF*[https://github.com/boazsegev/combine_pdf] and [pdftoimage](https://github.com/robflynn/pdftoimage) gems. This creates a new image in `public/pdf_thumbnails/[collection_name]/[file set id]-thumb.jpg`.
+We swap out the call with our own thumbnail generation method, which uses the (CombinePDF)[https://github.com/boazsegev/combine_pdf] and [pdftoimage](https://github.com/robflynn/pdftoimage) gems. This creates a new image in `public/pdf_thumbnails/[collection_name]/[file set id]-thumb.jpg`.
 
 ```ruby
           first_page = CombinePDF.load(new_filename).pages[0]
