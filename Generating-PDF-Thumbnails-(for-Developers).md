@@ -10,7 +10,7 @@ By default, Vault/Hyku uses the [Hydra Derivates gem](https://github.com/samvera
 
 *The default thumbnail (left) and the modified thumbnail (right)*
 
-To get around this, we use an alternative image-processing software called poppler-utils and other code libraries. PDF thumbnails are now automatically generated on item upload. To see the old instructions for running a script to generate thumbnails, see [here](https://github.com/eltiffster/vaultWikiImages/blob/master/old_pages/pdf_thumbnails.md).
+To get around this, we use an alternative image-processing software called [poppler-utils](https://en.wikipedia.org/wiki/Poppler_(software)) and other code libraries. PDF thumbnails are now automatically generated on item upload. To see the old instructions for running a script to generate thumbnails, see [here](https://github.com/eltiffster/vaultWikiImages/blob/master/old_pages/pdf_thumbnails.md).
 
 ## Notes for Developers
 Uploading an item triggers the Create Derivatives job, which in turn triggers a whole bunch of other files until it gets to `services/hyrax/file_derivative_service`. This is where the call to the Hydra Derivatives gem finally happens:
