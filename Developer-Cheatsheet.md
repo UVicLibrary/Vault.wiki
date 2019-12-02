@@ -36,7 +36,7 @@ AccountElevator.switch! "vault.library.uvic.ca"
 #### Change the permissions or ownership of a file or folder (recursively)
 * Change ownership: `sudo chown [username] [file name or path] -R`
 * Change group writing permissions (when logged in as the eponymous user of a group): `sudo chmod g+w [file name or path] -R`
-* See who a group's members are: `groups [groupname]`
+* See who a group's members are: `grep '[group name]' /etc/group`
  
 
 #### Clear the rails console
