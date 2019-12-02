@@ -1,6 +1,7 @@
 ## Cheatsheet (Jump to)
 * **[Notes for Developers](#notes-for-developers)**
   * **[Views Where Thumbnails Appear](#views-where-thumbnails-appear)**
+  * Return the path to a PDF thumbnail image, given a file set: `FileSet.pdf_thumbnail_path`
 
 By default, Vault/Hyku uses the [Hydra Derivates gem](https://github.com/samvera/hydra-derivatives) and Mini Magick to generate PDF thumbnails (see code [here](https://github.com/samvera/hyrax/blob/5a9d1be16ee1a9150646384471992b03aab527a5/app/services/hyrax/file_set_derivatives_service.rb#L49)). This works fine for PDFs that contain only either text or image, but we often have PDFs that contain images and text (the latter is often produced with [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition)). The automatically generated thumbnails for this kind of PDF turn out black and white with just text and no images.
 
@@ -48,6 +49,8 @@ We swap out the call with our own thumbnail generation method, which uses the *C
           image = PDFToImage.open(first_page_path).first.resize("50%").save(target_path) # Change to assets folder named by collection
           File.delete(first_page_path)
 ```
+
+To get the file path to a PDF file set's thumbnail, use the `FileSet.pdf_thumbnail_path` method.
 
 ### Views Where Thumbnails Appear
 I'm hoping to change and (re)index the paths for new and existing items in future.
