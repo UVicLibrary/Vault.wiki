@@ -24,7 +24,7 @@
 
 #### Switching users
 * Typically, we create one central user who owns (and therefore has permissions for) all of the directories and files associated with an app.
-* When we make changes through the command line, we do so as this central user so they retain ownership of the app. For Vault, this is sufia.
+* When we make changes through the command line, we do so as this central user (for Vault, this is sufia) so they retain ownership of the app. That way, any developer can switch users to sufia and make changes without changing permissions.
 * Sometimes we need to [change the ownership](#change-the-permissions-or-ownership-of-a-file-or-folder) of a file
 ```bash
 # Switch users to sufia
