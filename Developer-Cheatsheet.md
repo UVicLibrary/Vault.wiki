@@ -1,5 +1,6 @@
 ## Quick Links
 #### General Navigation or Command Line
+  * [Switching users](#switching-users)
   * [Start the rails console for vault.library.uvic.ca](#start-the-rails-console-for-vaultlibraryuvicca)
   * [Restart the server (i.e. Apache)](#restart-the-server-ie-apache)
   * [Change the permissions or ownership of a file or folder (recursively)](#change-the-permissions-or-ownership-of-a-file-or-folder)
@@ -20,6 +21,21 @@
 ***
 
 ## General Navigation (Command Line)
+
+#### Switching users
+* Typically, we create one central user who owns (and therefore has permissions for) all of the directories and files associated with an app.
+* When we make changes through the command line, we do so as this central user so they retain ownership of the app. For Vault, this is sufia.
+* Sometimes we need to [change the ownership](#change-the-permissions-or-ownership-of-a-file-or-folder) of a file
+```bash
+# Switch users to sufia
+sudo su sufia
+# Switch back to your own user
+su tjychan
+# Check the current user. In Putty, you can also see this as [tjychan@belinda ~]
+whoami
+# => tjychan
+```
+
 #### Start the rails console for vault.library.uvic.ca
 * log in as sufia
 * cd into `home/sufia/vault`
