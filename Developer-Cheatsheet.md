@@ -17,6 +17,8 @@
   * Finding a document by ID
   * Limiting results by model (collection, work, file set)
   * Updating or posting information
+#### Miscellaneous
+  * Change the visibility of a work, collection, or file set
 
 ***
 
