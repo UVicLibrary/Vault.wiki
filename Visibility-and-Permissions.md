@@ -3,6 +3,8 @@
 * [**Managing Permissions for Specific Users**](#managing-permissions-for-specific-users) - Dashboard > Manage Users > Edit Permissions
 * [**Troubleshooting Visibility Problems**](#troubleshooting-visibility-problems)
 * [**Notes for Developers**](#notes-for-developers)
+  * [**Related Files**](#related-files)
+  * [**General Overview**](#general-overview)
 
 Hyku/Vault generally has two settings in terms of visibility, **public** (viewable by anyone on the internet) and **private** (viewable only by those who have been given access).
 
@@ -99,4 +101,19 @@ You can also refer to the table below describing visibility errors, which refers
   * `show_actions`: "make public" and "make private" buttons
   * `flash_msg.js.erb`: renders `_public_or_private_msg`
   * `_public_or_private_msg`: notifies the user that the visibility job has been enqueued
+* `mailers/notification_mailer`: emails user saying that the job is done
+* `views/notification_mailer/email_notification`: html and text templates for the email sent with above mailer
 
+### General Overview
+What happens when you click the "make public" or "make private" button?
+1. The button triggers a POST action to `collections_controller#change_coll_visibility`, which does 2 things:
+   * starts a job
+     `Hyrax::ChangeCollVisibilityJob.perform_later(params[:id], user_email, visibility, request.base_url)`
+   * Ajax call to render a message notifying the user
+2. The Change Visibility job takes 4 parameters:
+   * the ID of the collection to change
+   * the user's (who clicked the button) email address
+   * a string that is either "public" or "private" depending on what the visibility of the collection should be
+   * the base url or domain name that's needed for the mailer's host email address (the "From" field)
+3. The last line of the job emails the user that the job is finished
+   * `::NotificationMailer.with(account_host: host, user_email: user_email, id: collection_id, visibility: visibility).email_notification.deliver`
