@@ -19,7 +19,7 @@
   * Updating or posting information
 #### Miscellaneous
   * Change the visibility of a work, collection, or file set
-
+  * Link_to tag with URL helpers (main_app)
 ***
 
 ## General Navigation (Command Line)
