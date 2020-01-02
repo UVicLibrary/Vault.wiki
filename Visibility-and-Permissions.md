@@ -2,6 +2,7 @@
 * **Make a Collection Public or Private** - Dashboard > Collection > [Click a collection] > Make Public or Make Private
 * [**Managing Permissions for Specific Users**](#managing-permissions-for-specific-users) - Dashboard > Manage Users > Edit Permissions
 * [**Troubleshooting Visibility Problems**](#troubleshooting-visibility-problems)
+* [**Notes for Developers**](#notes-for-developers)
 
 Hyku/Vault generally has two settings in terms of visibility, **public** (viewable by anyone on the internet) and **private** (viewable only by those who have been given access).
 
@@ -87,4 +88,15 @@ You can also refer to the table below describing visibility errors, which refers
     <td>You can see the work's page but not the collection's page. The collection doesn't appear on the home page's "All Collections" table. On the work's page, you can't view the file (viewer is loading forever or displays an error).</td>
   </tr>
 </table>
+
+## Notes for Developers
+
+### Related Files
+* `config/routes`: routes for controller actions
+* `controllers/hyrax/dashboard/collections_controller`: triggers the `change_coll_visibility` job
+* `jobs/hyrax/change_coll_visibility_job`: where the visibility actually changes
+* In `views/hyrax/dashboard/collections`:
+  * `show_actions`: "make public" and "make private" buttons
+  * `flash_msg.js.erb`: renders `_public_or_private_msg`
+  * `_public_or_private_msg`: notifies the user that the visibility job has been enqueued
 
