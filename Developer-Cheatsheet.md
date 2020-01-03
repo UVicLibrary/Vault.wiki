@@ -19,7 +19,7 @@
   * Limiting results by model (collection, work, file set)
   * Updating or posting information
   * [Return all index entries where a field is blank](#return-all-index-entries-where-a-field-is-blank)
-  *0[ Return all index entries where a field is NOT blank](#return-all-index-entries-where-a-field-is-not-blank)
+  * [ Return all index entries where a field is NOT blank](#return-all-index-entries-where-a-field-is-not-blank)
 #### Miscellaneous
   * Change the visibility of a work, collection, or file set
   * Link_to tag with URL helpers (main_app)
