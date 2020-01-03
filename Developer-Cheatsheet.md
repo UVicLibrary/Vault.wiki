@@ -18,7 +18,8 @@
   * Finding a document by ID
   * Limiting results by model (collection, work, file set)
   * Updating or posting information
-  * Return all index entires where a field is blank
+  * [Return all index entries where a field is blank](#return-all-index-entries-where-a-field-is-blank)
+  *0[ Return all index entries where a field is NOT blank](#return-all-index-entries-where-a-field-is-not-blank)
 #### Miscellaneous
   * Change the visibility of a work, collection, or file set
   * Link_to tag with URL helpers (main_app)
@@ -111,12 +112,12 @@ Every collection/work/file set presenter needs two parameters:
 
 #### Updating or posting information
 
-#### Return all index entires where a field is blank
+#### Return all index entries where a field is blank
 * Example: a field called `year_tesim`
 * In the `fq` box:
     `-year_tesim:["" TO *]`
 
-#### Return all index entries where a field has a value (i.e. NOT blank)
+#### Return all index entries where a field is NOT blank
 * Example: a field called `year_tesim`
 * In the `fq` box:
     `-year_tesim:[* TO *]`
