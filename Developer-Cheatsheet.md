@@ -6,6 +6,7 @@
   * [Change the permissions or ownership of a file or folder (recursively)](#change-the-permissions-or-ownership-of-a-file-or-folder)
   * [Clear the rails console](#clear-the-rails-console)
   * [Search recursively for a string (of text) in a directory or file](#search-recursively-for-a-string-of-text-in-a-directory-or-file)
+  * [Search for a string within a list of an object's methods](#search-for-a-string-within-a-list-of-an-object's-methods)
 #### Find [. . .] , given a [. . . ]
   * [Find the corresponding solr document, given a collection, work, or file set](#find-the-corresponding-solr-document-given-a-collection-work-or-file-set)
   * [Find all works in a collection, given that collection's ID](#Find-all-works-in-a-collection-given-that-collections-ID)
@@ -66,6 +67,11 @@ AccountElevator.switch! "vault.library.uvic.ca"
 * searches file names as well as the text within those files
 ```bash
 grep -rnw path/to/dir -e "search text"
+```
+
+#### Search for a string within a list of an object's methods
+```
+GenericWork.methods.grep(/string/)
 ```
 
 ## Find [. . .] , given a [. . . ]
