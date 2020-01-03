@@ -70,7 +70,7 @@ grep -rnw path/to/dir -e "search text"
 ```
 
 #### Search for a string within a list of an object's methods
-* For when you think there's a method that returns what you want, but you don't know/remember the syntax
+* For when you think there's already a method that returns what you want, but you don't know/remember the syntax
 ```
 GenericWork.methods.grep(/string/)
 ```
