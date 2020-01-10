@@ -23,6 +23,7 @@
 #### Miscellaneous
   * Change the visibility of a work, collection, or file set
   * Link_to tag with URL helpers (main_app)
+  * Reindex an item (.update_index)
 ***
 
 ## General Navigation (Command Line)
