@@ -1,8 +1,8 @@
 ## Cheatsheet (Jump to)
 * [Notes for Developers](#notes-for-developers)
   * [Related Files](#related-files)
-  * [Interval Dates (/)](#interval-dates-(/))
-  * [Other Notation (#, X, %, ~)](#other-notation-(#, X, %, ~))
+  * [Interval Dates (/)](#interval-dates-)
+  * [Other Notation (#, X, %, ~)](#other-notation--x--)
 
 EDTF or Extended Date/Time Format is a standardized way of expressing dates/times as a text string. From the [Library of Congress website](https://www.loc.gov/standards/datetime/):
 > The Extended Date/Time Format (EDTF) was created by the Library of Congress with the participation and support of the bibliographic community as well as communities with related interests. It defines features to be supported in a date/time string, features considered useful for a wide variety of applications.
