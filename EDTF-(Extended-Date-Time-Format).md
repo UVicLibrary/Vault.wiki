@@ -5,6 +5,7 @@ At time of writing, Hyku does not support EDTF. We have integrated EDTF into Vau
 
 For example, Vault saves dates in EDTF notation (e.g. `["1913/1921"]`) but displays them in humanized form to users (see image below). This conversion is handled by the edtf gem.  
 
+![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/humanized_edtf.png)
 *Human-readable label on a work's display page*
 
 We've also added the ability to sort works by title and date created in the following pages:
