@@ -35,6 +35,8 @@ Generally speaking, if the date is an interval, we want to sort on the earliest 
 
 **Note:** Single quotes mean that these values are strings.
 
+#### Interval Examples (/)
+
 |Description|date_created_tesim|year_sort_dtsi | year_sort_dtsim|
 |----|----------|----|--------|
 | 1. Two days within the same year | [ '1981-04-01/1981-05-02' ] | '1981-04-01T00:00:00Z' | [ '1981-04-01T00:00:00Z' ] |
@@ -44,3 +46,5 @@ Generally speaking, if the date is an interval, we want to sort on the earliest 
 
 Sorted in ascending order (oldest to newest): 4, 2, 1, 5  
 Sorted in descending order (newest to oldest): 5, 1, 2, 4
+
+#### Examples for Other Special Characters (#, X, %, ~)
