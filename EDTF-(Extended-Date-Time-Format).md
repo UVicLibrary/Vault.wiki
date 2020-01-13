@@ -27,7 +27,7 @@ Note that these extra data fields will show up only in the Solr interface and no
 Sort alphabetically on `title_sort_tesi`, which is a duplicate of the first value in `title_tesim`.
 
 ### Sorting by Date Created
-Dates are saved in Solr format (see ["Working with Dates"](https://lucene.apache.org/solr/guide/7_7/working-with-dates.html)) and can have year precision, month precision, or day precision. We ignore all other symbols (e.g. ?) for sorting and faceting purposes. We can facet dates by year.
+Dates are saved in Solr format (see ["Working with Dates"](https://lucene.apache.org/solr/guide/7_7/working-with-dates.html)) and can have year precision, month precision, or day precision. We ignore all other symbols (e.g. ?) for sorting and faceting purposes. We facet dates by year. Solr requires you to specify month, day, and time in its notation. If there's no month or day precision specified by the person entering the metadata, we save the date as midnight on Jan. 1 of that year. For example, `1981` would save into Solr as `1981-01-01T00:00:00Z`.
 
 For single dates, as opposed to date ranges or intervals, we simply copy the first value in `date_created_tesim` to the `year_sort_dtsi` and `year_sort_dtsim` fields.
 
