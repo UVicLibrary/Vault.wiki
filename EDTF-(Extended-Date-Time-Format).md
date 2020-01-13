@@ -1,3 +1,9 @@
+## Cheatsheet (Jump to)
+* [Notes for Developers](#notes-for-developers)
+  * [Related Files](#related-files)
+  * [Interval Dates (/)](#interval-dates-(/))
+  * [Other Notation (#, X, %, ~)](#other-notation-(#, X, %, ~))
+
 EDTF or Extended Date/Time Format is a standardized way of expressing dates/times as a text string. From the [Library of Congress website](https://www.loc.gov/standards/datetime/):
 > The Extended Date/Time Format (EDTF) was created by the Library of Congress with the participation and support of the bibliographic community as well as communities with related interests. It defines features to be supported in a date/time string, features considered useful for a wide variety of applications.
 
@@ -35,7 +41,7 @@ Generally speaking, if the date is an interval, we want to sort on the earliest 
 
 **Note:** Single quotes mean that these values are strings.
 
-#### Interval Examples (/)
+#### Interval Dates (/)
 
 |Description|date_created_tesim|year_sort_dtsi | year_sort_dtsim|
 |----|----------|----|--------|
@@ -47,4 +53,8 @@ Generally speaking, if the date is an interval, we want to sort on the earliest 
 Sorted in ascending order (oldest to newest): 4, 2, 1, 5  
 Sorted in descending order (newest to oldest): 5, 1, 2, 4
 
-#### Examples for Other Special Characters (#, X, %, ~)
+#### Other Notation (#, X, %, ~)
+
+X's are replaced with 0 -- so 19XX sorts as midnight on Jan. 1, 1900 and 195X sorts as midnight on Jan. 1, 1950.
+
+All other notation (#, ~ , ?, % ) is ignored -- so 1950% sorts as midnight on Jan. 1, 1950.
