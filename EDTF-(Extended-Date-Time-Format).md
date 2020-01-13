@@ -26,7 +26,7 @@ Note that these extra data fields will show up only in the Solr interface and no
 Sort alphabetically on `title_sort_tesi`, which is a duplicate of the first value in `title_tesim`.
 
 ### Sorting by Date Created
-Dates are saved in Solr format (see ["Working with Dates"](https://lucene.apache.org/solr/guide/7_7/working-with-dates.html)) and can have year precision, month precision, or day precision (or a combination thereof).
+Dates are saved in Solr format (see ["Working with Dates"](https://lucene.apache.org/solr/guide/7_7/working-with-dates.html)) and can have year precision, month precision, or day precision. We ignore all other symbols (e.g. ?) for sorting and faceting purposes. We can facet dates by year.
 
 For single dates, as opposed to date ranges or intervals, we simply copy the first value in `date_created_tesim` to the `year_sort_dtsi` and `year_sort_dtsim` fields.
 
@@ -34,4 +34,4 @@ Generally speaking, if the date is an interval, we want to sort on the earliest 
 
 |date_created_tesim|year_sort_dtsi | year_sort_dtsim|
 |----------|----|--------|
-
+|       |     |    |
