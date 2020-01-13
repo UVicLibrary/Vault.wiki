@@ -14,7 +14,7 @@ We've also added the ability to sort works by title and date created in the foll
 
 ## Notes for Developers
 
-Hyku saves almost every metadata field as a multiple, i.e. an array with one or more string values (see below). However, Solr can't sort on a multiple field like `tesim`. To get around this, we've modified Vault to create two new indexing fields called `title_sort_tesi`, `year_sort_dtsi`, and `year_sort_dtsim`
+Hyku saves almost every metadata field as a multiple, i.e. an array with one or more string values (see below). However, Solr can't sort on a multiple field like `tesim`. To get around this, we've modified Vault to create two new indexing fields called `title_sort_tesi`, `year_sort_dtsi`, and `year_sort_dtsim`.
 
 Note that these extra data fields will show up only in the Solr interface and not in the rails console.
 
@@ -23,8 +23,15 @@ Note that these extra data fields will show up only in the Solr interface and no
 * `indexers/work_indexer`
 
 ### Sorting by Title
+Sort alphabetically on `title_sort_tesi`, which is a duplicate of the first value in `title_tesim`.
 
 ### Sorting by Date Created
-Dates are saved in Solr format (see ["Working with Dates"](https://lucene.apache.org/solr/guide/7_7/working-with-dates.html)). Here are some examples of how we want to sort dates.
+Dates are saved in Solr format (see ["Working with Dates"](https://lucene.apache.org/solr/guide/7_7/working-with-dates.html)) and can have year precision, month precision, or day precision (or a combination thereof).
 
+For single dates, as opposed to date ranges or intervals, we simply copy the first value in `date_created_tesim` to the `year_sort_dtsi` and `year_sort_dtsim` fields.
+
+Generally speaking, if the date is an interval, we want to sort on the earliest date in the interval by ascending/descending order. This earliest date is saved into `year_sort_dtsi`. However, when we filter search results (using facets), we want to save every year in the interval into an array (see example in table below).
+
+|date_created_tesim|year_sort_dtsi | year_sort_dtsim|
+|----------|----|--------|
 
