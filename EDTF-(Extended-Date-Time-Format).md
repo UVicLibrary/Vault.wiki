@@ -1,7 +1,7 @@
 EDTF or Extended Date/Time Format is a standardized way of expressing dates/times as a text string. From the [Library of Congress website](https://www.loc.gov/standards/datetime/):
 > The Extended Date/Time Format (EDTF) was created by the Library of Congress with the participation and support of the bibliographic community as well as communities with related interests. It defines features to be supported in a date/time string, features considered useful for a wide variety of applications.
 
-At time of writing, Hyku does not support EDTF. We have integrated EDTF into Vault using the [edtf ruby gem](https://github.com/inukshuk/edtf-ruby), created by Sylvester Keil.
+At time of writing, Hyku (out of the box) does not support EDTF. We have integrated EDTF into Vault using the [edtf ruby gem](https://github.com/inukshuk/edtf-ruby), created by Sylvester Keil.
 
 For example, Vault saves dates in EDTF notation (e.g. `["1913/1921"]`) but displays them in humanized form to users (see image below). This conversion is handled by the edtf gem.  
 
@@ -27,12 +27,20 @@ Note that these extra data fields will show up only in the Solr interface and no
 Sort alphabetically on `title_sort_tesi`, which is a duplicate of the first value in `title_tesim`.
 
 ### Sorting by Date Created
-Dates are saved in Solr format (see ["Working with Dates"](https://lucene.apache.org/solr/guide/7_7/working-with-dates.html)) and can have year precision, month precision, or day precision. We ignore all other symbols (e.g. ?) for sorting and faceting purposes. We facet dates by year. Solr requires you to specify month, day, and time in its notation. If there's no month or day precision specified by the person entering the metadata, we save the date as midnight on Jan. 1 of that year. For example, `1981` would save into Solr as `1981-01-01T00:00:00Z`.
+Dates are saved in Solr format (see ["Working with Dates"](https://lucene.apache.org/solr/guide/7_7/working-with-dates.html)) and can have year precision, month precision, or day precision. We ignore all other EDTF symbols (e.g. ?) for sorting and faceting purposes. We facet dates by year. Solr requires you to specify month, day, and time in its notation. If there's no month or day precision specified by the person entering the metadata, we save the date as midnight on Jan. 1 of that year. For example, `1981` would save into Solr as `1981-01-01T00:00:00Z`.
 
 For single dates, as opposed to date ranges or intervals, we simply copy the first value in `date_created_tesim` to the `year_sort_dtsi` and `year_sort_dtsim` fields.
 
 Generally speaking, if the date is an interval, we want to sort on the earliest date in the interval by ascending/descending order. This earliest date is saved into `year_sort_dtsi`. However, when we filter search results (using facets), we want to save every year in the interval into an array (see example in table below).
 
-|date_created_tesim|year_sort_dtsi | year_sort_dtsim|
-|----------|----|--------|
-|       |     |    |
+**Note:** Single quotes mean that these values are strings.
+
+|Description|date_created_tesim|year_sort_dtsi | year_sort_dtsim|
+|----|----------|----|--------|
+| 1. Two days within the same year | '1981-04-01/1981-05-02' | '1981-04-01T00:00:00Z' | ['1981-04-01T00:00:00Z'] |
+| 2. Interval that straddles 2 years;<br>**no** month or day precision |    '1981/1982'   |   '1981-01-01T00:00:00Z'  |  [ '1981-01-01T00:00:00Z', '1982-01-01T00:00:00Z' ]  |
+| 3. Interval that straddles 2 years **with** day precision  |    '1995-12-01/1996-03-30' | '1995-12-01T00:00:00Z' | [ '1995-12-01T00:00:00Z', '1996-03-30T00:00:00Z' ] |
+| 4. Interval that straddles multiple years with day precision |  '1901-02-04/1910-12-09' |  '1901-01-01T00:00:00Z'  |  [ '1901-01-01T00:00:00Z', '1902-01-01T00:00:00Z', '1903-01-01T00:00:00Z'... '1910-12-09T00:00:00Z' ]  |
+
+Sorted in ascending order (oldest to newest): 4, 2, 1, 5
+Sorted in descending order (newest to oldest): 5, 1, 2, 4
