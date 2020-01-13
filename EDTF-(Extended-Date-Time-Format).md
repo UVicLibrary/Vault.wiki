@@ -37,10 +37,10 @@ Generally speaking, if the date is an interval, we want to sort on the earliest 
 
 |Description|date_created_tesim|year_sort_dtsi | year_sort_dtsim|
 |----|----------|----|--------|
-| 1. Two days within the same year | '1981-04-01/1981-05-02' | '1981-04-01T00:00:00Z' | ['1981-04-01T00:00:00Z'] |
-| 2. Interval that straddles 2 years;<br>**no** month or day precision |    '1981/1982'   |   '1981-01-01T00:00:00Z'  |  [ '1981-01-01T00:00:00Z', '1982-01-01T00:00:00Z' ]  |
-| 3. Interval that straddles 2 years **with** day precision  |    '1995-12-01/1996-03-30' | '1995-12-01T00:00:00Z' | [ '1995-12-01T00:00:00Z', '1996-03-30T00:00:00Z' ] |
-| 4. Interval that straddles multiple years with day precision |  '1901-02-04/1910-12-09' |  '1901-01-01T00:00:00Z'  |  [ '1901-01-01T00:00:00Z', '1902-01-01T00:00:00Z', '1903-01-01T00:00:00Z'... '1910-12-09T00:00:00Z' ]  |
+| 1. Two days within the same year | [ '1981-04-01/1981-05-02' ] | '1981-04-01T00:00:00Z' | [ '1981-04-01T00:00:00Z' ] |
+| 2. Interval that straddles 2 years;<br>**no** month or day precision |    [ '1981/1982' ]   |   '1981-01-01T00:00:00Z'  |  [ '1981-01-01T00:00:00Z', '1982-01-01T00:00:00Z' ]  |
+| 3. Interval that straddles 2 years **with** day precision  |   [ '1995-12-01/1996-03-30' ] | '1995-12-01T00:00:00Z' | [ '1995-12-01T00:00:00Z', '1996-03-30T00:00:00Z' ] |
+| 4. Interval that straddles multiple years with day precision | [ '1901-02-04/1910-12-09' ] |  '1901-01-01T00:00:00Z'  |  [ '1901-01-01T00:00:00Z', '1902-01-01T00:00:00Z', '1903-01-01T00:00:00Z'... '1910-12-09T00:00:00Z' ]  |
 
-Sorted in ascending order (oldest to newest): 4, 2, 1, 5
+Sorted in ascending order (oldest to newest): 4, 2, 1, 5  
 Sorted in descending order (newest to oldest): 5, 1, 2, 4
