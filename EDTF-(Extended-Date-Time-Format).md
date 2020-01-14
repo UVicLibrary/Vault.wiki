@@ -1,6 +1,6 @@
 ## Cheatsheet (Jump to)
 * [How Solr Stores EDTF Dates](#how-solr-stores-edtf-dates)
-  * [Interval Dates (/)](#interval-dates-)
+  * [Interval Dates ( / )](#interval-dates-)
   * [Other Notation (#, X, %, ~)](#other-notation--x--)
 * [Notes for Developers](#notes-for-developers)
   * [Related Files](#related-files)
@@ -21,6 +21,7 @@ We've also added the ability to sort works by title and date created in the foll
 * public collection pages - [example](https://vault.library.uvic.ca/collections/6576cedf-1282-4089-8351-08f73f4199b4?locale=en)
 * search results (sort results in ascending/descending order by title/date) - [example](https://vault.library.uvic.ca/catalog?utf8=%E2%9C%93&locale=en&search_field=all_fields&q=dickens)
 * faceted search results (filter results by date) - [example](https://vault.library.uvic.ca/catalog?utf8=%E2%9C%93&locale=en&search_field=all_fields&q=dickens)
+* search results within a collection - [example](https://vault.library.uvic.ca/collections/c9e55e4b-de7f-4efb-833a-e65555eb26b6?utf8=%E2%9C%93&sort=score+desc%2C+system_create_dtsi+desc&per_page=10&cq=octagonal&locale=en)
 
 ## How Solr Stores EDTF Dates
 
