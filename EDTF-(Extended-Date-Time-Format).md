@@ -1,6 +1,6 @@
 ## Cheatsheet (Jump to)
 * [How Solr Stores EDTF Dates](#how-solr-stores-edtf-dates)
-  * [Interval Dates ( / )](#interval-dates-)
+  * [Interval Dates ( / )](#interval-dates---)
   * [Other Notation (#, X, %, ~)](#other-notation--x--)
 * [Notes for Developers](#notes-for-developers)
   * [Related Files](#related-files)
