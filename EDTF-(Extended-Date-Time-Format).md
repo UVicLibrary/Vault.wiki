@@ -30,7 +30,7 @@ Solr requires you to specify month, day, and time in its notation even if there'
 
 For single dates, as opposed to date ranges or intervals, we simply copy the first value in `date_created_tesim` to the `year_sort_dtsi` and `year_sort_dtsim` fields.
 
-Generally speaking, if the date is an interval, we want to sort on the earliest date in the interval by ascending/descending order. This earliest date is saved into `year_sort_dtsi`. However, when we filter search results (using facets), we want to save every year in the interval into an array (see example in table below).
+If the date is an interval, we want to sort on the earliest date in the interval by ascending/descending order. This earliest date is saved into `year_sort_dtsi`. However, when we filter search results (using facets), we want to save every year in the interval into an array (see example in table below).
 
 **Note:** Single quotes mean that these values are strings.
 
