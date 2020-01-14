@@ -23,7 +23,9 @@ We've also added the ability to sort works by title and date created in the foll
 
 ## How Solr Stores EDTF Dates
 
-Dates are saved in Solr format (see ["Working with Dates"](https://lucene.apache.org/solr/guide/7_7/working-with-dates.html)) and can have year precision, month precision, or day precision. We ignore all other EDTF symbols (e.g. ?) for sorting and faceting purposes. We facet dates by year. Solr requires you to specify month, day, and time in its notation. If there's no month or day precision specified by the person entering the metadata, we save the date as midnight on Jan. 1 of that year. For example, `1981` would save into Solr as `1981-01-01T00:00:00Z`.
+Dates are saved in Solr format according to the ISO 8601 specification (see ["Working with Dates"](https://lucene.apache.org/solr/guide/7_7/working-with-dates.html)) and can specify year, month, date, and time (UTC) for sorting and faceting purposes.
+
+Solr requires you to specify month, day, and time in its notation even if there's no month or day precision specified by the person entering the metadata. In general, we sort according to the earliest possible specified date. For example, `1981` would save into Solr as `1981-01-01T00:00:00Z`, or midnight on Jan. 1, 1981.
 
 For single dates, as opposed to date ranges or intervals, we simply copy the first value in `date_created_tesim` to the `year_sort_dtsi` and `year_sort_dtsim` fields.
 
@@ -51,7 +53,7 @@ All other notation (#, ~ , ?, % ) is ignored -- so 1950% sorts as midnight on Ja
 
 ## Notes for Developers
 
-Hyku saves almost every metadata field as a multiple, i.e. an array with one or more string values (see below). However, Solr can't sort on a multiple field like `tesim`. To get around this, we've modified Vault to create two new indexing fields called `title_sort_tesi`, `year_sort_dtsi`, and `year_sort_dtsim`.
+Hyku saves almost every metadata field as a multiple, i.e. an array with one or more string values (see below). However, Solr can't sort on a multiple field like `tesim`. To get around this, we've modified Vault to create two new indexing fields called `title_sort_ssi`, `year_sort_dtsi`, and `year_sort_dtsim`.
 
 Note that these extra data fields will show up only in the Solr interface and not in the rails console.
 
@@ -60,5 +62,5 @@ Note that these extra data fields will show up only in the Solr interface and no
 * `indexers/work_indexer`
 
 ### Sorting by Title
-Sort alphabetically on `title_sort_tesi`, which is a duplicate of the first value in `title_tesim`.
+Sort alphabetically on `title_sort_ssi`, which is a duplicate of the first value in `title_tesim`.
 
