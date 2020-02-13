@@ -24,6 +24,7 @@
   * Change the visibility of a work, collection, or file set
   * Link_to tag with URL helpers (main_app)
   * Reindex an item (.update_index)
+  * See the manifest for a specific work - add /manifest.json after the work ID
 ***
 
 ## General Navigation (Command Line)
