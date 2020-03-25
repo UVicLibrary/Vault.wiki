@@ -13,7 +13,7 @@
 #### Create a Sample or Test Object
   * [collection presenter with admin privileges](#collection-presenter-with-admin-privileges)
   * [work show presenter with admin privileges](#work-show-presenter-with-admin-privileges)
-  * file set presenter with admin privileges
+  * [file set presenter with admin privileges](#file-set-presenter-with-admin-privileges)
 #### The Solr Admin Panel
   * Finding a document by ID
   * Limiting results by model (collection, work, file set)
