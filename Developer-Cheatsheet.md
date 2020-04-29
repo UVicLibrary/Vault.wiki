@@ -26,6 +26,7 @@
   * Link_to tag with URL helpers (main_app)
   * Reindex an item (.update_index)
   * See the manifest for a specific work - add /manifest.json after the work ID
+  * Return the current host/tenant - Account.find_by(tenant: Apartment::Tenant.current).&cname
 ***
 
 ## General Navigation (Command Line)
