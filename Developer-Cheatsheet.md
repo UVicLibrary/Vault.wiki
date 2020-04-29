@@ -1,12 +1,13 @@
 ## Quick Links
-#### General Navigation or Command Line
-  * [Switching users](#switching-users)
-  * [Start the rails console for vault.library.uvic.ca](#start-the-rails-console-for-vaultlibraryuvicca)
+#### Command Line
   * [Restart the server (i.e. Apache)](#restart-the-server-ie-apache)
   * [Change the permissions or ownership of a file or folder (recursively)](#change-the-permissions-or-ownership-of-a-file-or-folder)
   * [Clear the rails console](#clear-the-rails-console)
   * [Search recursively for a string (of text) in a directory or file](#search-recursively-for-a-string-of-text-in-a-directory-or-file)
   * [Search for a string within a list of an object's methods](#search-for-a-string-within-a-list-of-an-object's-methods)
+#### Navigating the Rails Console
+  * [Switching users](#switching-users)
+  * [Start the rails console for vault.library.uvic.ca](#start-the-rails-console-for-vaultlibraryuvicca)
 #### Find [. . .] , given a [. . . ]
   * [Find the corresponding solr document, given a collection, work, or file set](#find-the-corresponding-solr-document-given-a-collection-work-or-file-set)
   * [Find all works in a collection, given that collection's ID](#Find-all-works-in-a-collection-given-that-collections-ID)
