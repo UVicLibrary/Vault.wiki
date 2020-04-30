@@ -1,4 +1,4 @@
-As of April 2020, we are using Hyrax version 2.3.3, which uses the [PulUvRails](https://github.com/pulibrary/pul_uv_rails) gem by Princeton University Libraries. The latter is deprecated and has been removed from Hyrax 3. We want to upgrade our [Universal Viewer](https://universalviewer.io/) to be similar to the one in Hyrax 3.
+As of April 2020, we are using Hyrax version 2.3.3, which uses the [PulUvRails](https://github.com/pulibrary/pul_uv_rails) gem by Princeton University Libraries. The latter is deprecated and has been removed from Hyrax 3. We want to upgrade our [Universal Viewer](https://universalviewer.io/) to be like the one in Hyrax 3.
 
 Check [this commit](https://github.com/UVicLibrary/Vault/commit/4fe385597a263af19acf4a6871bc91fd0fd0d5f5) for a list of file changes (Note: some of these changes are for adding page-level metadata to the upgraded viewer. For some reason, `rake hyrax:universal_viewer:install` didn't work for us.)
 
