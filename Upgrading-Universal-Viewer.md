@@ -28,7 +28,7 @@ The following steps to finish the upgrade are based on [this issue](https://gith
      mv app/views/hyrax/base/_new_representative_media.html.erb app/views/hyrax/base/_representative_media.html.erb
      mv public/uv.html public/uv.html
      ```
-     Note: There is already a `uv.html` file in the `public` folder that you will have to rename or delete
+     **Note:** There is already a `uv.html` file in the `public` folder that you will have to rename or delete
      
 4. Make sure you've copied over all the other files from the commit referenced above (`iiif_helper.rb`, `child_types.rb`, `uv-config.json`, etc.). Otherwise, you will get errors saying Hyku/Hyrax can't find these files.
 
