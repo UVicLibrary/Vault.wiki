@@ -18,7 +18,7 @@ The following steps to finish the upgrade are based on [this issue](https://gith
      ```
     Or, if your node or npm version is not high enough, or you can't install yarn, run through the tasks in [package.json](https://github.com/UVicLibrary/Vault/blob/master/package.json) manually using files extracted from installing uv-hello-world.
     ```
-    cd [path to hyku]
+    cd [path to hyku or hyrax]
     git clone https://github.com/eltiffster/uv.git
     mv uv public/
     ```
@@ -30,5 +30,5 @@ The following steps to finish the upgrade are based on [this issue](https://gith
      ```
      Note: There is already a `uv.html` file in the `public` folder that you will have to rename or delete
      
-     
+4. Make sure you've copied over all the other files from the commit referenced above (`iiif_helper.rb`, `child_types.rb`, `uv-config.json`, etc.). Otherwise, you will get errors saying Hyku/Hyrax can't find these files.
 
