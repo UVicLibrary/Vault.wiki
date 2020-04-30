@@ -8,7 +8,7 @@ The following steps to finish the upgrade are based on [this issue](https://gith
 
      `git clone https://github.com/UniversalViewer/uv-hello-world.git`
 
-2. Install and copy to Hyku app.
+2. Install and copy it to Hyku app.
      ```
      cd uv-hello-world
      npm i
@@ -16,10 +16,11 @@ The following steps to finish the upgrade are based on [this issue](https://gith
      cd [path to hyku or hyrax]
      yarn install
      ```
-    Or, if your node or npm version is not high enough, or you can't install yarn, do
+    Or, if your node or npm version is not high enough, or you can't install yarn, run through the tasks in [package.json](https://github.com/UVicLibrary/Vault/blob/master/package.json) manually using files extracted from installing uv-hello-world.
     ```
-    cd uv-hello-world
-    
+    cd [path to hyku]
+    git clone https://github.com/eltiffster/uv.git
+    mv uv public/
     ```
 
 3. Rename/replace files to apply changes
