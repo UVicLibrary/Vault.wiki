@@ -16,10 +16,18 @@ The following steps to finish the upgrade are based on [this issue](https://gith
      cd [path to hyku or hyrax]
      yarn install
      ```
+    Or, if your node or npm version is not high enough, or you can't install yarn, do
+    ```
+    cd uv-hello-world
+    
+    ```
 
 3. Rename/replace files to apply changes
-     
-     `mv app/views/hyrax/base/_new_representative_media.html.erb app/views/hyrax/base/_representative_media.html.erb`
+     ```bash
+     mv app/views/hyrax/base/_new_representative_media.html.erb app/views/hyrax/base/_representative_media.html.erb
+     mv public/uv.html public/uv.html
+     ```
+     Note: There is already a `uv.html` file in the `public` folder that you will have to rename or delete
      
      
 
