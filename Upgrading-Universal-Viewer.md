@@ -18,9 +18,8 @@ The following steps to finish the upgrade are based on [this issue](https://gith
      ```
     Or, if your node or npm version is not high enough, or you can't install yarn, run through the tasks in [package.json](https://github.com/UVicLibrary/Vault/blob/master/package.json) manually using files extracted from installing uv-hello-world.
     ```
-    cd [path to hyku or hyrax]
+    cd [path to hyku or hyrax]/public
     git clone https://github.com/eltiffster/uv.git
-    mv uv public/
     ```
 
 3. Rename/replace files to apply changes
