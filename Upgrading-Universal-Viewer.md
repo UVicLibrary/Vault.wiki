@@ -16,18 +16,13 @@ The following steps to finish the upgrade are based on [this issue](https://gith
      cd [path to hyku or hyrax]
      yarn install
      ```
-    Or, if your node or npm version is not high enough, or you can't install yarn, run through the tasks in [package.json](https://github.com/UVicLibrary/Vault/blob/master/package.json) manually using files extracted from installing uv-hello-world.
-    ```
+    Or, you can install the node modules elsewhere (e.g. in `/usr/local`) and then move the installed module into the `public` folder.
+    ```bash
+    cd /usr/local
+    git clone https://github.com/UniversalViewer/uv-hello-world.git
+    cd uv-hello-world
+    npm i
+    cp uv.zip [path to hyku or hyrax]/public # or mv uv.zip [path to hyku or hyrax]/public
     cd [path to hyku or hyrax]/public
-    git clone https://github.com/eltiffster/uv.git
+    unzip uv.zip
     ```
-
-3. Rename/replace files to apply changes
-     ```bash
-     mv app/views/hyrax/base/_new_representative_media.html.erb app/views/hyrax/base/_representative_media.html.erb
-     mv public/uv.html public/uv.html
-     ```
-     **Note:** There is already a `uv.html` file in the `public` folder that you will have to rename or delete
-     
-4. Make sure you've copied over all the other files from the commit referenced above (`iiif_helper.rb`, `child_types.rb`, `uv-config.json`, etc.). Otherwise, you will get errors saying Hyku/Hyrax can't find these files.
-
