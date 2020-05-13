@@ -26,9 +26,20 @@ The following steps to finish the upgrade are based on [this issue](https://gith
     cd [path to hyku or hyrax]/public
     unzip uv.zip
     ```
-3. We need to create/modify some files in order to swap out the old viewer for the new one.
-   * `/public/uv/uv.html` - [see here](https://github.com/UVicLibrary/Vault/blob/master/public/uv/uv.html)
-   * `/views/base/hyrax/iiif_viewers/_universal_viewer.html.erb` - [see here](https://github.com/UVicLibrary/Vault/blob/master/app/views/hyrax/base/iiif_viewers/_universal_viewer.html.erb)
-   * `/views
 
-   How to see a preview of the new viewer:
+3. Hyrax still needs a few extra files or else you will get an error message.
+   * `/helpers/hyrax/iiif_helper.rb` - [see here](https://github.com/UVicLibrary/Vault/blob/master/app/helpers/hyrax/iiif_helper.rb)
+   * `/services/hyrax/child_types.rb` - [see here](https://github.com/UVicLibrary/Vault/blob/master/app/services/hyrax/child_types.rb)
+   * `/public/uv/uv-config.json` - [see here](https://github.com/UVicLibrary/Vault/blob/master/public/uv/uv-config.json)
+
+4. We need to create/modify some files in order to swap out the old viewer for the new one.
+   * `/public/uv/uv.html` - [see here](https://github.com/UVicLibrary/Vault/blob/master/public/uv/uv.html)
+   * `/views/hyrax/base/iiif_viewers/_universal_viewer.html.erb` - [see here](https://github.com/UVicLibrary/Vault/blob/master/app/views/hyrax/base/iiif_viewers/_universal_viewer.html.erb)
+   * `/views/hyrax/base/_representative_media.html.erb` - [see here](https://github.com/UVicLibrary/Vault/blob/master/app/views/hyrax/base/_representative_media.html.erb)
+
+5. Your UV iframe will draw on the following URL (replace stuff in square brackets to fit your install):
+
+   `[tenant base url]/uv/uv.html#?[manifest link]&config=[tenant base url]/uv/uv-config.json`
+
+   * `tenant base url` is the domain name for your tenant (e.g. test.library.uvic.ca)
+   * `manifest link` is the link to the work id + manifest.json (`/concerns/generic_works/[work id goes here]/manifest.json`)
