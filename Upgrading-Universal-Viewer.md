@@ -26,3 +26,9 @@ The following steps to finish the upgrade are based on [this issue](https://gith
     cd [path to hyku or hyrax]/public
     unzip uv.zip
     ```
+3. We need to create/modify some files in order to swap out the old viewer for the new one.
+   * `/public/uv/uv.html` - [see here](https://github.com/UVicLibrary/Vault/blob/master/public/uv/uv.html)
+   * `/views/base/hyrax/iiif_viewers/_universal_viewer.html.erb` - [see here](https://github.com/UVicLibrary/Vault/blob/master/app/views/hyrax/base/iiif_viewers/_universal_viewer.html.erb)
+   * `/views
+
+   How to see a preview of the new viewer:
