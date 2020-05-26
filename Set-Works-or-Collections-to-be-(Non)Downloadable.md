@@ -1,7 +1,7 @@
 ## Set Downloads by Collection
 
 To set all works in a collection to be downloadable or non-downloadable
-1. Go to **the Edit page** for a Collection
+1. Go to **the Edit page** for a collection
 2. Click the **Discovery tab**
 3. Click the **Allow downloads** or **Disallow downloads** button
 4. Vault will process your files automatically and send you an email when it's done
