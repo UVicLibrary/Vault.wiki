@@ -10,7 +10,7 @@ To set all works in a collection to be downloadable or non-downloadable
 
 ## Batch Uploads
 
-To set a work to be downloadable or not, add a column "downloadable" and set its value to be either
+To set a work to be downloadable or not, add a column "downloadable" and make each value either
 1. **"true"** - downloads enabled (for that specific work)
 2. **"false"** - downloads disabled (for that specific work)
 
