@@ -1,0 +1,19 @@
+## Set Downloads by Collection
+
+To set all works in a collection to be downloadable or non-downloadable
+1. Go to **the Edit page** for a Collection
+2. Click the **Discovery tab**
+3. Click the **Allow downloads** or **Disallow downloads** button
+4. Vault will process your files automatically and send you an email when it's done
+
+<kbd>![image of downloadable buttons in interface](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/downloadable_buttons.png)</kbd>
+
+## Batch Uploads
+
+To set a work to be downloadable or not, add a column "downloadable" and set its value to be either
+1. "true" - downloads enabled (for that specific work)
+2. "false" - downloads disabled (for that specific work)
+
+Here's a sample of lines of a CSV:
+
+<kbd>![sample csv](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/sample_downloadable_csv.png)</kbd>
