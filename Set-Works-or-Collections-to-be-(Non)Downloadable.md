@@ -14,6 +14,6 @@ To set a work to be downloadable or not, add a column "downloadable" and set its
 1. "true" - downloads enabled (for that specific work)
 2. "false" - downloads disabled (for that specific work)
 
-Here's a sample of lines of a CSV:
+Here are some sample lines from a CSV:
 
 <kbd>![sample csv](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/sample_downloadable_csv.png)</kbd>
