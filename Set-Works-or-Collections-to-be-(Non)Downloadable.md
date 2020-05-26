@@ -17,3 +17,5 @@ To set a work to be downloadable or not, add a column "downloadable" and set its
 Here are some sample lines from a CSV:
 
 <kbd>![sample csv](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/sample_downloadable_csv.png)</kbd>
+
+If you don't specify the downloadable attribute during a batch upload, works will default to non-downloadable.
