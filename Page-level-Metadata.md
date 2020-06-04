@@ -28,7 +28,7 @@ To work around this, we use the [IIIF presentation](https://github.com/iiif-prez
 
 In `app/controllers/hyrax/works_controller_behavior.rb#manifest` ([link](https://github.com/UVicLibrary/Vault/blob/master/app/controllers/concerns/hyrax/works_controller_behavior.rb)):
 
-```
+```ruby
           # Add title and description
           resource.label = fs.title.first
           resource.description = fs.description.first
