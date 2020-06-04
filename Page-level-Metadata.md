@@ -7,6 +7,7 @@ By default, Universal Viewer (UV) shows work-level metadata in the "More Informa
 Below is an example of a file set's abstract/transcript on its dedicated page, followed by a screenshot of what it looks like in the viewer.
 
 ![file set transcript](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/file_set_transcript.PNG)
+
 ![viewer transcript](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/viewer_transcript.PNG)
 
 To include page-level metadata or transcription, simply add it to a CSV for the batch uploader.
