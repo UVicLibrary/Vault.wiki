@@ -29,18 +29,18 @@ To work around this, we use the [IIIF presentation](https://github.com/iiif-prez
 In `app/controllers/hyrax/works_controller_behavior.rb#manifest` ([link](https://github.com/UVicLibrary/Vault/blob/master/app/controllers/concerns/hyrax/works_controller_behavior.rb)):
 
 ```ruby
-          # Add title and description
-          resource.label = fs.title.first
-          resource.description = fs.description.first
-          # Add other metadata
-          metadata_labels = fs.attribute_names -
-              ["head", "tail", "date_uploaded", "depositor", "date_modified",
-               "relative_path", "import_url", "based_near", "access_control_id",
-               "embargo_id", "lease_id", "label", "description", "title"] # Don't need these last 3 because they are handled separately
-          metadata = metadata_labels.each_with_object([]) do |label_name, array|
-            key = label_name.to_s.humanize
-            value = fs[label_name].first
-            next unless value.present?
-            array.push(key => value)
-          end
+# Add title and description
+resource.label = fs.title.first
+resource.description = fs.description.first
+# Add other metadata
+metadata_labels = fs.attribute_names -
+    ["head", "tail", "date_uploaded", "depositor", "date_modified",
+    "relative_path", "import_url", "based_near", "access_control_id",
+    "embargo_id", "lease_id", "label", "description", "title"] # Don't need these last 3 because they are handled separately
+    metadata = metadata_labels.each_with_object([]) do |label_name, array|
+        key = label_name.to_s.humanize
+        value = fs[label_name].first
+        next unless value.present?
+        array.push(key => value)
+    end
 ```
