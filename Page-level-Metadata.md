@@ -17,10 +17,10 @@ To include page-level metadata or transcription, simply add it to a CSV for the 
 ### Overview
 1. Integrate file set metadata into the IIIF manifest used by Universal Viewer (add /manifest.json to the end of a show page link for a work)
 3. Insert event hooks (initial load, when user clicks thumbnail, etc.) ([jump here](#insert-event-hooks))
-4. Grab the file set ID from the selected thumbnail([jump here[(#grab-the-file-set-id-from-the-selected-thumbnail))
-5. Make a request to the manifest link using the file set ID
-6. Receive and parse the JSON response for the correct page-level metadata
-7. Update the metadata panel with that page's information
+4. Grab the file set ID from the selected thumbnail ([jump here](#grab-the-file-set-id-from-the-selected-thumbnail))
+5. Make a request to the manifest link using the file set ID ([jump here](#make-a-request-to-the-manifest-link))
+6. Receive and parse the JSON response for the correct page-level metadata ([jump here](#receive-and-parse-the-JSON-response))
+7. Update and populate the metadata panel with that page's information ([jump here](#update-and-populate-the-metadata-panel))
 
 #### Integrate Page or File Set Metadata into a IIIF Manifest
 
@@ -49,12 +49,102 @@ metadata_labels = fs.attribute_names -
 
 #### Insert event hooks
 
-First, we create an event inside `public/uv/lib/GalleryComponent.js` ([link](https://github.com/UVicLibrary/Vault/blob/master/public/uv/lib/GalleryComponent.js#L57)). Insert this around line 57:
+For the initial load, we create an event inside `public/uv/lib/GalleryComponent.js` ([link](https://github.com/UVicLibrary/Vault/blob/master/public/uv/lib/GalleryComponent.js#L57)). Insert this around line 57:
 ```js
 //Add event here
 var event = new Event('thumbsLoaded');
 document.dispatchEvent(event);
 console.log("Thumbs loaded");
 ```
+Then in `public/uv/uv.html` ([link](https://github.com/UVicLibrary/Vault/blob/master/public/uv/uv.html#L98)):
+```js
+          document.addEventListener('thumbsLoaded', function(e) { // See public/uv/lib/iiif-gallery-component.js
+             // Delete everything currently in the metadata panel and replace it with our template
+             $('.iiif-metadata-component').empty();
+             var template = '<div class="groups"><div class="group"><div class="header">About this image</div><div class="items"></div></div></div>';
+             $('.iiif-metadata-component').append(template);
+             generateMetadata();
+```
+In the same file, add other events ([link](https://github.com/UVicLibrary/Vault/blob/master/public/uv/uv.html#L104)):
+```js
+             // Refresh the metadata panel if user clicks the thumbnail gallery, arrows, or does an image search
+              $('.thumbsView').add('.prevOptions').add('.nextOptions').add('a.go.btn.btn-primary').on('click', function() {
+                 generateMetadata();
+              });
+              // On clicking next or prev arrows in the center panel
+              $(document).on('click', '.paging', function(){
+                generateMetadata();
+              });
+              // Or prese enter in the image search bar
+              $('.autoCompleteText').keypress(function(event) {
+                if (event.keyCode === 13) {
+                 generateMetadata();
+                }
+```
+#### Make a request to the manifest link
+In `public/uv/uv.html` (inside a script tag):
+```js
+             // Generate html for file set metadata by making a request to the manifest URL at generic-work/[id]/manifest.json
+             function generateMetadata() {
+               var manifestUrl = window.location.hash.split('&')[0].replace('#?manifest=', '');
+               $.get(manifestUrl, "", success, "json");
+```
 
 #### Grab the file set ID from the selected thumbnail
+In `public/uv/uv.html` (inside a script tag):
+```js
+    function success(data) { //if successful ajax request
+        //$('.iiif-metadata-component').empty();
+        var selected = $('.thumbs').find('.selected'); // the current thumbnail
+
+        if (typeof selected !== 'undefined') {
+               var index = parseInt(selected.attr('id').replace('thumb',''));
+        } else { // There are no thumbnails because there is only 1 image
+               var index = 0;
+        }
+
+#### Receive and parse the JSON response
+In `public/uv/uv.html` (inside a script tag):
+```js
+         // Grab title, description, and other metadata from the manifest
+         var title = data.sequences[0].canvases[index].images[0].resource.label;
+         var description = data.sequences[0].canvases[index].images[0].resource.description;
+         var metadata = data.sequences[0].canvases[index].images[0].resource.metadata;
+```
+
+#### 
+```js
+            // Dynamically generates a label/value pair for a metadata field (e.g. creator, contributor, etc.)
+            // label, value are strings
+            function generateItem(label, value) {
+              var item = $(document.createElement("div")).addClass("item" + " _" + label.toLowerCase());
+              var label = $(document.createElement("div")).addClass("label").text(label);
+              var values = $(document.createElement("div")).addClass("values");
+              if (label.html() == 'Transcript') {
+                  values.html('<div class="value" style="white-space: pre-wrap;">' + value + '</div>');
+              } else {
+                  values.html('<div class="value">' + value + '</div>');
+              }
+              item.append(label, values);
+              return item;
+            }// generateItem()
+```
+
+#### Update and populate the metadata panel
+Create and populate a template with the relevant metadata, then append it to the metadata panel. In `public/uv/uv.html` (inside a script tag):
+```js
+            // Dynamically generates a label/value pair for a metadata field (e.g. creator, contributor, etc.)
+            // label, value are strings
+            function generateItem(label, value) {
+              var item = $(document.createElement("div")).addClass("item" + " _" + label.toLowerCase());
+              var label = $(document.createElement("div")).addClass("label").text(label);
+              var values = $(document.createElement("div")).addClass("values");
+              if (label.html() == 'Transcript') {
+                  values.html('<div class="value" style="white-space: pre-wrap;">' + value + '</div>');
+              } else {
+                  values.html('<div class="value">' + value + '</div>');
+              }
+              item.append(label, values);
+              return item;
+            }// generateItem()
+```
