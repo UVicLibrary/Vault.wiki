@@ -19,7 +19,7 @@ To include page-level metadata or transcription, simply add it to a CSV for the 
 3. Insert event hooks (initial load, when user clicks thumbnail, etc.) ([jump here](#insert-event-hooks))
 4. Grab the file set ID from the selected thumbnail ([jump here](#grab-the-file-set-id-from-the-selected-thumbnail))
 5. Make a request to the manifest link using the file set ID ([jump here](#make-a-request-to-the-manifest-link))
-6. Receive and parse the JSON response for the correct page-level metadata ([jump here](#receive-and-parse-the-JSON-response))
+6. Receive and parse the JSON response for the correct page-level metadata ([jump here](#receive-and-parse-the-json-response))
 7. Update and populate the metadata panel with that page's information ([jump here](#update-and-populate-the-metadata-panel))
 
 #### Integrate Page or File Set Metadata into a IIIF Manifest
@@ -102,6 +102,7 @@ In `public/uv/uv.html` (inside a script tag):
         } else { // There are no thumbnails because there is only 1 image
                var index = 0;
         }
+```
 
 #### Receive and parse the JSON response
 In `public/uv/uv.html` (inside a script tag):
