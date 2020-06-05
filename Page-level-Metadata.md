@@ -14,6 +14,8 @@ To include page-level metadata or transcription, simply add it to a CSV for the 
 
 ## Developer Notes
 
+A guide to implementing file set or page-level metadata in Universal Viewer.
+
 ### Overview
 1. Integrate file set metadata into the IIIF manifest used by Universal Viewer (add /manifest.json to the end of a show page link for a work)
 3. Insert event hooks (initial load, when user clicks thumbnail, etc.) ([jump here](#insert-event-hooks))
