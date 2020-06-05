@@ -12,12 +12,15 @@ Below is an example of a file set's abstract/transcript on its dedicated page, f
 
 To include page-level metadata or transcription, simply add it to a CSV for the batch uploader.
 
+## Developer Notes
+
 ### Overview
 1. Integrate file set metadata into the IIIF manifest used by Universal Viewer (add /manifest.json to the end of a show page link for a work)
-3. Insert a hook that detects when a user selects a new page
-4. Make a request to the manifest link
-5. Receive and parse the JSON response for the correct page-level metadata
-6. Update the metadata panel with that page's information
+3. Insert event hooks (initial load, when user clicks thumbnail, etc.) ([jump here](#insert-event-hooks))
+4. Grab the file set ID from the selected thumbnail([jump here[(#grab-the-file-set-id-from-the-selected-thumbnail))
+5. Make a request to the manifest link using the file set ID
+6. Receive and parse the JSON response for the correct page-level metadata
+7. Update the metadata panel with that page's information
 
 #### Integrate Page or File Set Metadata into a IIIF Manifest
 
@@ -43,3 +46,15 @@ metadata_labels = fs.attribute_names -
         array.push(key => value)
     end
 ```
+
+#### Insert event hooks
+
+First, we create an event inside `public/uv/lib/GalleryComponent.js` ([link](https://github.com/UVicLibrary/Vault/blob/master/public/uv/lib/GalleryComponent.js#L57)). Insert this around line 57:
+```js
+//Add event here
+var event = new Event('thumbsLoaded');
+document.dispatchEvent(event);
+console.log("Thumbs loaded");
+```
+
+#### Grab the file set ID from the selected thumbnail
