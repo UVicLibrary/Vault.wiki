@@ -4,13 +4,13 @@
 
 By default, Universal Viewer (UV) shows work-level metadata in the "More Information" panel on the right side. We have changed this to show file set-level or page-level metadata, mainly so that users can view a page's transcription alongside its image. Whenever a user selects or views a different page, the metadata panel refreshes with metadata for the newly selected page.
 
+To include page-level metadata or transcription, simply add it to a CSV for the batch uploader in the "File" row.
+
 Below is an example of a file set's abstract/transcript on its dedicated page, followed by a screenshot of what it looks like in the viewer.
 
 ![file set transcript](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/file_set_transcript.PNG)
 
 ![viewer transcript](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/viewer_transcript.PNG)
-
-To include page-level metadata or transcription, simply add it to a CSV for the batch uploader.
 
 ## Developer Notes
 
