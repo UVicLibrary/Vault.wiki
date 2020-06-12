@@ -9,6 +9,11 @@ To set all works in a collection to be downloadable or non-downloadable
 <kbd>![image of downloadable buttons in interface](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/downloadable_buttons.png)</kbd>
 
 ## Batch Uploads
+Here are some sample lines from a CSV:
+
+<kbd>![sample csv](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/sample_downloadable_csv.png)</kbd>
+
+If you don't specify the downloadable attribute during a batch upload, **works will default to downloadable**.
 
 To set a work to be downloadable or not, add a column "downloadable" and make each value either
 1. **"true"** - downloads enabled (for that specific work)
@@ -19,9 +24,3 @@ To set a work to be downloadable or not, add a column "downloadable" and make ea
 To enable or disable downloads for a single work, go to **Edit work** > **sidebar**. When creating a work, the box is checked by default.
 
 <img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/work_sidebar.png" width=50% />
-
-Here are some sample lines from a CSV:
-
-<kbd>![sample csv](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/sample_downloadable_csv.png)</kbd>
-
-If you don't specify the downloadable attribute during a batch upload, **works will default to downloadable**.
