@@ -1,3 +1,8 @@
+## Cheatsheet (Jump to)
+* [Set Downloads by Collection](#set-downloads-by-collection) - Dashboard > Edit collection > Discovery tab
+* [Batch Uploads](#batch-uploads) - downloadable column > "false" for non-downloadable (omit for downloadable)
+* [Single Work](#single-work) - sidebar > check for downloadable (default) or uncheck to disable downloads
+
 ## Set Downloads by Collection
 
 To set all works in a collection to be downloadable or non-downloadable
@@ -23,4 +28,4 @@ To set a work to be downloadable or not, add a column "downloadable" and make ea
 
 To enable or disable downloads for a single work, go to **Edit work** > **sidebar**. When creating a work, the box is checked by default.
 
-<img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/work_sidebar.png" width=50% />
+<kbd><img src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/work_sidebar.png" width=50% /></kbd>
