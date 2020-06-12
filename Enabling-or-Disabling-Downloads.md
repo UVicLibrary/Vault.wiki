@@ -14,6 +14,12 @@ To set a work to be downloadable or not, add a column "downloadable" and make ea
 1. **"true"** - downloads enabled (for that specific work)
 2. **"false"** - downloads disabled (for that specific work)
 
+## Single Work
+
+To enable or disable downloads for a single work, go to **Edit work** > **sidebar**. When creating a work, the box is checked by default.
+
+![](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/work_sidebar.png)
+
 Here are some sample lines from a CSV:
 
 <kbd>![sample csv](https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/sample_downloadable_csv.png)</kbd>
