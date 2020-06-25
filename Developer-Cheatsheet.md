@@ -1,6 +1,5 @@
 ## Quick Links
 #### Command Line
-  * [Switching users](#switching-users)
   * [Restart the server (i.e. Apache)](#restart-the-server-ie-apache)
   * [Change the permissions or ownership of a file or folder (recursively)](#change-the-permissions-or-ownership-of-a-file-or-folder)
   * [Search recursively for a string (of text) in a directory or file](#search-recursively-for-a-string-of-text-in-a-directory-or-file)
@@ -15,6 +14,9 @@
   * [collection presenter with admin privileges](#collection-presenter-with-admin-privileges)
   * [work show presenter with admin privileges](#work-show-presenter-with-admin-privileges)
   * [file set presenter with admin privileges](#file-set-presenter-with-admin-privileges)
+#### Working with Metadata
+  * [List IIIF metadata fields](#list-iiif-metadata-fields)(which appear in the IIIF manifest)
+  * [List controlled vocabulary fields](#list-controlled-vocabulary-fields)(also called authority fields) FileSet.controlled_properties
 #### The Solr Admin Panel
   * Finding a document by ID
   * Limiting results by model (collection, work, file set)
@@ -30,21 +32,6 @@
 ***
 
 ## General Navigation (Command Line)
-
-#### Switching users
-* Typically, we create one central user who owns (and therefore has permissions for) all of the directories and files associated with an app. For Vault, this is sufia.
-* Most common reason to switch users: need sudo privileges to install a package, which sufia doesn't have but your user account does
-* When we make changes through the command line, we do so as sufia so they retain ownership of the app. That way, any developer can switch users to sufia and make changes without changing permissions.
-* Sometimes we need to [change the ownership](#change-the-permissions-or-ownership-of-a-file-or-folder) of a file
-```bash
-# Switch users to sufia
-sudo su sufia
-# Switch back to your own user
-su tjychan
-# Check the current user. In Putty, you can also see this as [tjychan@belinda ~]
-whoami
-# => tjychan
-```
 
 #### Start the rails console for vault.library.uvic.ca
 * log in as sufia
