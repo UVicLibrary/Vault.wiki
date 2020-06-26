@@ -39,8 +39,7 @@
 ## General Navigation (Command Line)
 
 #### Start the rails console for vault.library.uvic.ca
-* log in as sufia
-* cd into `home/sufia/vault`
+* login and cd into `home/sufia/vault`
 ```bash
 rails c -e production
 AccountElevator.switch! "vault.library.uvic.ca"
@@ -181,3 +180,11 @@ gw.save
 <%= link_to "link text", main_app.toggle_downloads_path(local_variable: value...), remote: true, method: post, class: "some-class" %>
 ```
 * See `views/hyrax/dashboard/collections/_form_discovery.html.erb` as [an example](https://github.com/UVicLibrary/Vault/blob/master/app/views/hyrax/dashboard/collections/_form_discovery.html.erb)
+
+#### Reindex an item
+* `gw.update_index` (same for collections and file sets)
+
+#### Return the current host/tenant
+* `request.base_url` (for views) or `Account.find_by(tenant: Apartment::Tenant.current).&cname` (where `request.base_url doesn't work)
+* As a true/false statement to check which tenant:
+  * `request.base_url.include? "vault"` or `Account.find_by(tenant: Apartment::Tenant.current).&cname.include? "vault"`
