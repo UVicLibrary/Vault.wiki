@@ -15,8 +15,8 @@
   * [work show presenter with admin privileges](#work-show-presenter-with-admin-privileges)
   * [file set presenter with admin privileges](#file-set-presenter-with-admin-privileges)
 #### Working with Metadata
-  * [List IIIF metadata fields](#list-iiif-metadata-fields)(which appear in the IIIF manifest)
-  * [List controlled vocabulary fields](#list-controlled-vocabulary-fields)(also called authority fields) FileSet.controlled_properties
+  * [List IIIF metadata fields](#list-iiif-metadata-fields) (which appear in the IIIF manifest)
+  * [List controlled vocabulary fields](#list-controlled-vocabulary-fields) (also called authority fields)
 #### The Solr Admin Panel
   * Finding a document by ID
   * Limiting results by model (collection, work, file set)
@@ -94,6 +94,19 @@ Every collection/work/file set presenter needs two parameters:
 
 #### File set presenter with admin privileges
 `Hyrax::FileSetPresenter.new(solr_document, "admin")`
+
+## Working with Metadata
+
+#### List IIIF metadata fields
+`Hyrax.config.iiif_metadata_fields`
+* This is defined in `lib/hyrax/configuration.rb`
+
+#### List controlled vocabulary fields
+```ruby
+fs = FileSet.last # Pick a specific file set or generic work
+FileSet.controlled_properties
+=> [:creator, :contributor, etc.]
+```
 
 ## The Solr Admin Panel
 
