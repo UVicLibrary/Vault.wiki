@@ -162,3 +162,22 @@ FileSet.controlled_properties
 * Example: a field called `year_tesim`
 * In the `fq` box:
     `-year_tesim:[* TO *]`
+
+## Miscellaneous
+
+#### Change visibility of a collection, work, or file set
+* See [instructions](https://github.com/UVicLibrary/Vault/wiki/Visibility-and-Permissions) on how to do this through the interface
+* For a generic work, for example:
+```ruby
+gw = GenericWork.last
+gw.visibility = "open"
+gw.save
+```
+* To make a work private, you would do `gw.visibility = "restricted"` and `gw.save`
+
+#### Link_to tag with helpers
+* If you are using a helper path that is outside the hyrax namespace (e.g. `toggle_downloads_path`), you will have to format the `link_to` tag like this:
+```ruby
+<%= link_to "link text", main_app.toggle_downloads_path(local_variable: value...), remote: true, method: post, class: "some-class" %>
+```
+* See `views/hyrax/dashboard/collections/_form_discovery.html.erb` as [an example](https://github.com/UVicLibrary/Vault/blob/master/app/views/hyrax/dashboard/collections/_form_discovery.html.erb)
