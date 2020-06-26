@@ -29,11 +29,10 @@
   * [Return all index entries where a field is blank](#return-all-index-entries-where-a-field-is-blank)
   * [Return all index entries where a field is NOT blank](#return-all-index-entries-where-a-field-is-not-blank)
 #### Miscellaneous
-  * Change the visibility of a work, collection, or file set
-  * Link_to tag with URL helpers (main_app)
-  * Reindex an item (.update_index)
-  * See the manifest for a specific work - add /manifest.json after the work ID
-  * Return the current host/tenant - Account.find_by(tenant: Apartment::Tenant.current).&cname
+  * [Change the visibility of a work, collection, or file set](#change-visibility-of-a-collection-work-or-file-set)
+  * [Link_to tag with route helpers](#link_to-tag-with-route-helpers)
+  * [Reindex an item](#reindex-an-item)
+  * [Return the current host/tenant](#return-the-current-hosttenant)
 ***
 
 ## General Navigation (Command Line)
@@ -174,7 +173,7 @@ gw.save
 ```
 * To make a work private, you would do `gw.visibility = "restricted"` and `gw.save`
 
-#### Link_to tag with helpers
+#### Link_to tag with route helpers
 * If you are using a helper path that is outside the hyrax namespace (e.g. `toggle_downloads_path`), you will have to format the `link_to` tag like this:
 ```ruby
 <%= link_to "link text", main_app.toggle_downloads_path(local_variable: value...), remote: true, method: post, class: "some-class" %>
