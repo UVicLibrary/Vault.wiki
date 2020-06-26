@@ -17,6 +17,10 @@
 #### Working with Metadata
   * [List IIIF metadata fields](#list-iiif-metadata-fields) (which appear in the IIIF manifest)
   * [List controlled vocabulary fields](#list-controlled-vocabulary-fields) (also called authority fields)
+  * [List required fields](#list-required-fields)
+  * [List primary terms](#list-primary-terms) (fields above the fold)
+  * [List secondary terms](#list-secondary-terms) ("additional fields" below the fold)
+  * [List all terms](#list-all-terms)
 #### The Solr Admin Panel
   * [Finding a document by ID](#finding-a-document-by-id)
   * [Common query parameters](#common-query-parameters)
@@ -108,6 +112,26 @@ fs = FileSet.last # Pick a specific file set or generic work
 FileSet.controlled_properties
 => [:creator, :contributor, etc.]
 ```
+
+#### List required fields
+* For a generic work: `Hyrax::GenericWorkForm.required_fields`
+* For a file set: `Hyrax::FileSetForm.required_fields`
+* See hyrax list of [notable methods](https://samvera.github.io/customize-metadata-edit-form.html#notable-workform-methods)
+
+#### List primary terms
+* For a generic work: `Hyrax::GenericWorkForm.primary_terms`
+* For a file set: `Hyrax::FileSetForm.primary_terms`
+* See hyrax list of [notable methods](https://samvera.github.io/customize-metadata-edit-form.html#notable-workform-methods)
+
+#### List secondary terms
+* For a generic work: `Hyrax::GenericWorkForm.secondary_terms`
+* For a file set: `Hyrax::FileSetForm.secondary_terms`
+* See hyrax list of [notable methods](https://samvera.github.io/customize-metadata-edit-form.html#notable-workform-methods)
+
+#### List all terms
+* For a generic work: `Hyrax::GenericWorkForm.terms`
+* For a file set: `Hyrax::FileSetForm.terms`
+* See hyrax list of [notable methods](https://samvera.github.io/customize-metadata-edit-form.html#notable-workform-methods)
 
 ## The Solr Admin Panel
 
