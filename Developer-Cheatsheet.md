@@ -119,11 +119,12 @@ FileSet.controlled_properties
 * Click Query
 
 #### Common query parameters
-* See [Solr documentation](https://lucene.apache.org/solr/guide/7_3/common-query-parameters.html)
+* See Solr documentation [here](https://lucene.apache.org/solr/guide/7_3/query-screen.html) and [here](https://lucene.apache.org/solr/guide/7_3/common-query-parameters.html)
 
-#### Limiting results by model (collection, work, file set)
+#### Limiting results by model
 * Go to the Query page in the Solr dashboard
 * In `fq`, type `has_model_ssim:` and then the model name (e.g. `GenericWork`, `FileSet`)
+* Click Query
 
 #### Updating or posting information
 * See [Solr Documentation](https://lucene.apache.org/solr/guide/7_3/documents-screen.html)
