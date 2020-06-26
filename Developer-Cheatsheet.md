@@ -18,11 +18,12 @@
   * [List IIIF metadata fields](#list-iiif-metadata-fields) (which appear in the IIIF manifest)
   * [List controlled vocabulary fields](#list-controlled-vocabulary-fields) (also called authority fields)
 #### The Solr Admin Panel
-  * Finding a document by ID
-  * Limiting results by model (collection, work, file set)
-  * Updating or posting information
+  * [Finding a document by ID](#finding-a-document-by-id)
+  * [Common query parameters](#common-query-parameters)
+  * [Limiting results by model](#limiting-results-by-model) (collection, work, file set)
+  * [Updating or posting information](#updating-or-posting-information)
   * [Return all index entries where a field is blank](#return-all-index-entries-where-a-field-is-blank)
-  * [ Return all index entries where a field is NOT blank](#return-all-index-entries-where-a-field-is-not-blank)
+  * [Return all index entries where a field is NOT blank](#return-all-index-entries-where-a-field-is-not-blank)
 #### Miscellaneous
   * Change the visibility of a work, collection, or file set
   * Link_to tag with URL helpers (main_app)
@@ -111,10 +112,21 @@ FileSet.controlled_properties
 ## The Solr Admin Panel
 
 #### Finding a document by ID
+* Navigate to a show page for a work or file set
+* Copy its ID from the URL
+* Go to the Query page in the Solr dashboard
+* In `fq`, type `id:` and then paste in the item ID
+* Click Query
+
+#### Common query parameters
+* See [Solr documentation](https://lucene.apache.org/solr/guide/7_3/common-query-parameters.html)
 
 #### Limiting results by model (collection, work, file set)
+* Go to the Query page in the Solr dashboard
+* In `fq`, type `has_model_ssim:` and then the model name (e.g. `GenericWork`, `FileSet`)
 
 #### Updating or posting information
+* See [Solr Documentation](https://lucene.apache.org/solr/guide/7_3/documents-screen.html)
 
 #### Return all index entries where a field is blank
 * Example: a field called `year_tesim`
