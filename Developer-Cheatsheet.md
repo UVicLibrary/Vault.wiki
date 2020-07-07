@@ -184,6 +184,6 @@ gw.save
 * `gw.update_index` (same for collections and file sets)
 
 #### Return the current host/tenant
-* `request.base_url` (for views) or `Account.find_by(tenant: Apartment::Tenant.current).&cname` (where `request.base_url doesn't work)
+* `request.base_url` (for views) or `Account.find_by(tenant: Apartment::Tenant.current).&cname` (where `request.base_url` doesn't work)
 * As a true/false statement to check which tenant:
   * `request.base_url.include? "vault"` or `Account.find_by(tenant: Apartment::Tenant.current).&cname.include? "vault"`
