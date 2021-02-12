@@ -19,7 +19,7 @@ Loading time is defined by the time for the first thumbnail of a compound object
 
 ### Presenters
 * `hyrax/iiif_manifest_presenter.rb`
-* `hyrax/custom iiif_manifest_presenter.rb`
+* `hyrax/custom iiif_manifest_presenter.rb` (inherits from above)
 
 ### Services
 * `hyrax/manifest_builder_service.rb`
