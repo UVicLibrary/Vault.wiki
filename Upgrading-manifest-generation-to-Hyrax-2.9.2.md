@@ -31,3 +31,4 @@ Loading time is defined by the time for the first thumbnail of a compound object
   * Rename/refactor `concerns/displays_image` into `hyrax/displays_image` and update references accordingly
 * Integrate option to cache manifests
 * Change `config/features.rb` to include FlipFlop for manifest caching
+* Add support for PNGs with transparency
