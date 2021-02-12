@@ -13,11 +13,11 @@
 * `hyrax/manifest_builder_service.rb`
 * `hyrax/custom_manifest_builder_service.rb` (inherits from above)
 
-## To Do
-
 ### Presenters
 * `hyrax/iiif_manifest_presenter.rb`
 * `hyrax/custom iiif_manifest_presenter.rb`
+
+## To Do
 
 ### Config
 * `features.rb`
