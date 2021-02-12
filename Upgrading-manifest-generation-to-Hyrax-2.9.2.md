@@ -1,6 +1,14 @@
+See https://github.com/samvera/hyrax/pull/4412/files
 * Install [Draper](https://github.com/drapergem/draper) gem: `gem 'draper', '~> 4.0'`
 
-## Transferred
+## Performance Tests
+Loading time is defined by the time for the first thumbnail of a compound object to load. In all instances, caching is disabled. Refreshed page 5 times and recorded the median time.
+|          | 5G      | Fast 3G | Slow 3G |
+| ---------|---------| --------|---------|
+| Before   | 1:09.64s|1:37.33s | Time out|
+| After    |         |         |
+
+## Initial Upgrade Files
 
 ### Controllers
 * `concerns/hyku/iiif_manifest`
@@ -9,17 +17,17 @@
 * `concerns/hyrax/solr_document_behavior.rb`
 * `concerns/hyrax/solr_document/metadata.rb`
 
-### Services
-* `hyrax/manifest_builder_service.rb`
-* `hyrax/custom_manifest_builder_service.rb` (inherits from above)
-
 ### Presenters
 * `hyrax/iiif_manifest_presenter.rb`
 * `hyrax/custom iiif_manifest_presenter.rb`
 
+### Services
+* `hyrax/manifest_builder_service.rb`
+* `hyrax/custom_manifest_builder_service.rb` (inherits from above)
+
 ## To Do
-
-### Config
-* `features.rb`
-
-See https://github.com/samvera/hyrax/pull/4412/files
+* Refactor to align with later versions of Hyku/Hyrax
+  * Absorb `Hyku::IiifManifest` into `Hyrax::WorksControllerBehavior` and then delete `Hyku::IiifManifest`
+  * Rename/refactor `concerns/displays_image` into `hyrax/displays_image` and update references accordingly
+* Integrate option to cache manifests
+* Change `config/features.rb` to include FlipFlop for manifest caching
