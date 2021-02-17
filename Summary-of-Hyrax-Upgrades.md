@@ -11,6 +11,7 @@
   * In [CdmMigrator::BatchCreateFilesJob](https://github.com/UVicLibrary/cdm_migrator/blob/master/app/jobs/cdm_migrator/batch_create_files_job.rb#L11):
   * swap out the `Hyrax::Actors::FileSetActor` with a [`Hyrax::Actors::OrderedMembersActor`](https://github.com/samvera/hyrax/blob/v2.9.2/app/actors/hyrax/actors/ordered_members_actor.rb)?
   * swap the whole job out with [`AttachFilesToWorkWithOrderedMembersJob`](https://github.com/samvera/hyrax/blob/v2.9.2/app/jobs/attach_files_to_work_with_ordered_members_job.rb)?
+  * Need to see if work.ordered_members is available when attaching to work
   
 * Related Files:
   * [`app/jobs/attach_files_to_work_with_ordered_members_job.rb`](https://github.com/samvera/hyrax/blob/v2.9.2/app/jobs/attach_files_to_work_with_ordered_members_job.rb)
@@ -20,7 +21,7 @@
 ## 2.5.0
 ### Bug Fixes
 * [Release link](https://github.com/samvera/hyrax/releases/tag/v2.5.0) and [comparison with 2.3.3](https://github.com/samvera/hyrax/compare/v2.3.3...v2.5.0)
-* Ldp::Conflict occurring on all new works once it starts
+* [Ldp::Conflict](https://github.com/samvera/hyrax/issues/3128) occurring on all new works once it starts
 * Collection thumbnails [don't show in search results](https://github.com/samvera/hyrax/pull/3291)
 
 ## 2.6.0
@@ -33,6 +34,10 @@
 
 ## 2.7.0
 * Deprecates collection [file size feature](https://github.com/samvera/hyrax/commit/de538608559fba6401b76d1cc59eb6191fa4591a)
+* Support for non-ascii characters in [filenames](https://github.com/samvera/hyrax/commit/4ae0d3f5c3c0651a32e3517205a15641009a6ec4)
+
+## 2.9.3
+* Remove dependency on ES6
 
 ## Already Done
 * Upgrade UV and eliminate dependency on the [pul_uv_rails gem](https://github.com/pulibrary/pul_uv_rails) (deprecated)
