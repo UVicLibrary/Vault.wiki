@@ -1,5 +1,5 @@
 ## 2.4.0
-### Bug fixes
+### Bug Fixes
 * Inconsistent spacing on [edit works page](https://github.com/samvera/hyrax/pull/3359/commits/bc2e86b1481b078124fb38af35fd091d56d8a7f2)
 * Wraps [long file names](https://github.com/samvera/hyrax/pull/3332/commits/39098be7da7ddfe35f82da3c0c8248fcd0f822e3) without spaces
 * Adds [flash notice](https://github.com/samvera/hyrax/pull/3334/commits/f8e94bdd4d8f3d055964320a2b3c645c519dfd9c) for successful deactivation of embargoes
@@ -7,11 +7,19 @@
 
 ### Enhancements
 * Option to swap the [`CreateWithFilesActor`](https://github.com/samvera/hyrax/blob/v2.9.2/app/actors/hyrax/actors/create_with_files_actor.rb) with a [`CreateWithOrderedFilesActor`](https://github.com/samvera/hyrax/blob/v2.9.2/app/actors/hyrax/actors/create_with_files_ordered_members_actor.rb) to speed up the uploading process for works with many file sets (see comments in `CreateWithOrderedFilesActor` for more)
-* Required Files:
+* Integrate with CdmMigrator?
+  * In [CdmMigrator::BatchCreateFilesJob](https://github.com/UVicLibrary/cdm_migrator/blob/master/app/jobs/cdm_migrator/batch_create_files_job.rb#L11):
+  * swap out the `Hyrax::Actors::FileSetActor` with a [`Hyrax::Actors::OrderedMembersActor`](https://github.com/samvera/hyrax/blob/v2.9.2/app/actors/hyrax/actors/ordered_members_actor.rb)?
+  * swap the whole job out with [`AttachFilesToWorkWithOrderedMembersJob`](https://github.com/samvera/hyrax/blob/v2.9.2/app/jobs/attach_files_to_work_with_ordered_members_job.rb)?
+  
+* Related Files:
+  * [`app/jobs/attach_files_to_work_with_ordered_members_job.rb`](https://github.com/samvera/hyrax/blob/v2.9.2/app/jobs/attach_files_to_work_with_ordered_members_job.rb)
+  * [`app/actors/hyrax/actors/create_with_files_ordered_members_actor.rb`](https://github.com/samvera/hyrax/blob/v2.9.2/app/actors/hyrax/actors/ordered_members_actor.rb)
+  * [`config/initializers/hyrax.rb`](https://github.com/samvera/hyrax/blob/v2.9.2/app/actors/hyrax/actors/ordered_members_actor.rb)
 
 ## 2.5.0
-### Bug fixes
-* [Release link](https://github.com/samvera/hyrax/releases/tag/v2.5.0) and [comparison](https://github.com/samvera/hyrax/compare/v2.3.3...v2.5.0)
+### Bug Fixes
+* [Release link](https://github.com/samvera/hyrax/releases/tag/v2.5.0) and [comparison with 2.3.3](https://github.com/samvera/hyrax/compare/v2.3.3...v2.5.0)
 * Ldp::Conflict occurring on all new works once it starts
 * Collection thumbnails [don't show in search results](https://github.com/samvera/hyrax/pull/3291)
 
