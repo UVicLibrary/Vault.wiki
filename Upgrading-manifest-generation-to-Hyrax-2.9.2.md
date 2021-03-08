@@ -36,3 +36,4 @@ Loading time is defined by the time for the first thumbnail of a compound object
 * Integrate option to cache manifests
 * Change `config/features.rb` to include FlipFlop for manifest caching
 * Add support for PNGs with transparency
+* Change the JS code in `public/uv.html` to only show label fields (without "label" in the label)
