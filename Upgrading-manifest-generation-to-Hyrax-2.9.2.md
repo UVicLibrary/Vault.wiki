@@ -5,7 +5,7 @@ Loading time is defined by the time for the first thumbnail of a compound object
 |          | 5G      | Fast 3G | Slow 3G |
 | ---------|---------| --------|---------|
 | Before   | 1:09.64s|1:37.33s | Time out|
-| After    |8.77s    |  31.96s  | Time out|
+| After    |0:08.77s    |  0:31.96s  | Time out|
 
 ## Initial Upgrade Files
 
