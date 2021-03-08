@@ -1,12 +1,11 @@
 See https://github.com/samvera/hyrax/pull/4412/files
-* Install [Draper](https://github.com/drapergem/draper) gem: `gem 'draper', '~> 4.0'`
 
 ## Performance Tests
 Loading time is defined by the time for the first thumbnail of a compound object to load. In all instances, caching is disabled. Refreshed page 5 times and recorded the median time.
 |          | 5G      | Fast 3G | Slow 3G |
 | ---------|---------| --------|---------|
 | Before   | 1:09.64s|1:37.33s | Time out|
-| After    |8.77s    |  31.96  | Time out|
+| After    |8.77s    |  31.96s  | Time out|
 
 ## Initial Upgrade Files
 
@@ -24,6 +23,9 @@ Loading time is defined by the time for the first thumbnail of a compound object
 ### Services
 * `hyrax/manifest_builder_service.rb`
 * `hyrax/custom_manifest_builder_service.rb` (inherits from above)
+
+### Other
+* Install [Draper](https://github.com/drapergem/draper) gem: `gem 'draper', '~> 4.0'`
 
 ## To Do
 * Refactor to align with later versions of Hyku/Hyrax
