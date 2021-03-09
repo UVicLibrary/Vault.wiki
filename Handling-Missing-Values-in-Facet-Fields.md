@@ -1,4 +1,4 @@
-Sometimes values are missing from the label field for controlled properties, such as "exhibition catalogs" from the genre (label) field.
+Sometimes values are missing from the label field for controlled properties, such as "exhibition catalogs" from the genre (label) field. In this guide,
 
 **URI field** refers to the Solr field that contains URIs (e.g. "genre_tesim").
 
@@ -7,6 +7,10 @@ Sometimes values are missing from the label field for controlled properties, suc
 **Shadow field** refers to a custom field configured in Blacklight, created specifically to handle an exception that is missing from the label field (e.g.`genre_sim`). This field must end in `sim` (as opposed to `tesim`) in order to facet properly.
 
 ## How to Fix It
+
+We create a [shadow field](#create-and-configure-the-shadow-field) that will give us the faceting functionality that we want for the missing value. Then we configure it to imitate the label field. So, for example, the text for a link should be the missing value ("exhibition catalogs") and it should display the proper number of hits (i.e. items with the corresponding URI for the missing value).
+
+Then we divert searches that would normally lead to the label field to use this shadow field instead. This includes links on a work show page as well as links in the facet partial.
 
 ### Create and Configure the Shadow Field
 
