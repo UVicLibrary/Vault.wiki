@@ -1,4 +1,6 @@
-Sometimes values are missing from the label field for controlled properties, such as "exhibition catalogs" from the genre (label) field. In this guide,
+Sometimes values are missing from the label field for controlled properties, such as "exhibition catalogs" from the genre (label) field. Reindexing a work with the correct label fields does persist the right values, but it breaks faceting/filtering behaviour for all values, meaning the correct works don't show up in filtered search results.
+
+In this guide,
 
 **URI field** refers to the Solr field that contains URIs (e.g. "genre_tesim").
 
