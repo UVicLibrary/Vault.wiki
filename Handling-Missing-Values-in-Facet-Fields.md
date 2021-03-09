@@ -2,7 +2,7 @@ Sometimes values are missing from the label field for controlled properties, suc
 
 In this guide,
 
-**URI field** refers to the Solr field that contains URIs (e.g. "genre_tesim").
+**URI field** refers to the Solr field that contains URIs (e.g. `genre_tesim`).
 
 **Label field** refers to the field that contains the corresponding label values (e.g.`genre_label_sim`).
 
