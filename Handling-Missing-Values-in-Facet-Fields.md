@@ -12,6 +12,10 @@ We create a [shadow field](#create-and-configure-the-shadow-field) that will giv
 
 Then we divert searches that would normally lead to the label field to use this shadow field instead. This includes links on a work show page as well as links in the facet partial.
 
+- [Create and Configure the Shadow Field](#create-and-configure-the-shadow-field)
+- [Create a Facet Partial](#create-a-facet-partial)
+- [Link to the Facet on a Work Show Page](#link-to-the-facet-on-a-work-show-page)
+
 ### Create and Configure the Shadow Field
 
 Create/configure a "shadow field" that consists of only one value based on the URI field ("genre_sim"). This is set in `app/controllers/catalog_controller.rb`. Configure it with the following options:
