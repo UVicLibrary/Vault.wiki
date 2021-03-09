@@ -9,5 +9,5 @@ File sets are members of works, and works are members of collections.
 <img alt="diagram of the relationship between Collections, Works, and File Sets" src="https://raw.githubusercontent.com/eltiffster/vaultWikiImages/master/hierarchy-final.png" width="100%" />  
 
 
-For more information about these categories, see the section on ["Definitions"](https://docs.google.com/document/d/1BN7_YnaCZXhbRTOqWooXhGz2SBojpLI-js5d28db6lU/edit) in the official Hyku Documentation (draft).
+For more information about these categories, see the section on ["Definitions"](https://docs.google.com/document/d/1BN7_YnaCZXhbRTOqWooXhGz2SBojpLI-js5d28db6lU/edit#heading=h.a11ofqgh1ixf) in the official Hyku Documentation (draft).
 
