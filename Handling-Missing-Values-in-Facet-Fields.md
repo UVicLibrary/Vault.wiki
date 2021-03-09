@@ -1,7 +1,9 @@
 Sometimes values are missing from the label field for controlled properties, such as "exhibition catalogs" from the genre (label) field.
 
 **URI field** refers to the Solr field that contains URIs (e.g. "genre_tesim").
+
 **Label field** refers to the field that contains the corresponding label values (e.g.`genre_label_sim`).
+
 **Shadow field** refers to a custom field configured in Blacklight, created specifically to handle an exception that is missing from the label field (e.g.`genre_sim`). This field must end in `sim` (as opposed to `tesim`) in order to facet properly.
 
 ## How to Fix It
