@@ -24,6 +24,9 @@
 * [Ldp::Conflict](https://github.com/samvera/hyrax/issues/3128) occurring on all new works once it starts
 * Collection thumbnails [don't show in search results](https://github.com/samvera/hyrax/pull/3291)
 
+## Hyku 2.1.0
+* Upgrade Hyrax to 2.5.0: See [change notes](https://github.com/samvera/hyku/pull/1585/commits/503f46e3ca8b41e9fe68fe61cb09a6c8d80fc127)
+
 ## Hyrax 2.6.0
 
 ### Support upgrades of bundled gems
