@@ -41,3 +41,4 @@
 
 ## Already Done
 * Upgrade UV and eliminate dependency on the [pul_uv_rails gem](https://github.com/pulibrary/pul_uv_rails) (deprecated)
+* Upgrade IIIF Manifest generation up to 2.9.2 and most aspects of the viewer. See [wiki page](https://github.com/UVicLibrary/Vault/wiki/Upgrading-manifest-generation-to-Hyrax-2.9.2) for more details.
