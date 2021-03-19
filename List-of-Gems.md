@@ -1,5 +1,4 @@
-## Bundled with Hyrax
-* 
+## Bundled with [Hyrax](https://github.com/samvera/hyrax)
 * [Blacklight](https://github.com/projectblacklight/blacklight) - search-related behaviours (e.g. faceting)
 * [Hydra Derivatives](https://github.com/samvera/hydra-derivatives) - creating derivatives from images, videos, pdfs, etc.
 * [MiniMagick](https://github.com/minimagick/minimagick) - creating image derivatives
