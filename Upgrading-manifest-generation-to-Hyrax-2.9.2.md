@@ -28,11 +28,6 @@ Loading time is defined by the time for the first thumbnail of a compound object
 * Install [Draper](https://github.com/drapergem/draper) gem: `gem 'draper', '~> 4.0'`
 
 ## To Do
-* Refactor to align with later versions of Hyku/Hyrax
-  * Rename/refactor `concerns/displays_image` into `hyrax/displays_image` and update references accordingly
-  * Absorb `Hyku::IiifManifest` into `Hyrax::WorksControllerBehavior` and then delete `Hyku::IiifManifest`
-  * Remove the iiif-presentation gem
-  * Delete unused presenters: `Hyku::FullMetadatWorkShowPresenter`, `Hyku::ManifestEnabledWorkShowPresenter`
 * Integrate option to cache manifests
 * Change `config/features.rb` to include FlipFlop for manifest caching
 * Add support for PNGs with transparency
