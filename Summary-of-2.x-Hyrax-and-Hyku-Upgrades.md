@@ -1,4 +1,4 @@
-## 2.4.0
+## Hyrax 2.4.0
 ### Bug Fixes
 * Inconsistent spacing on [edit works page](https://github.com/samvera/hyrax/pull/3359/commits/bc2e86b1481b078124fb38af35fd091d56d8a7f2)
 * Wraps [long file names](https://github.com/samvera/hyrax/pull/3332/commits/39098be7da7ddfe35f82da3c0c8248fcd0f822e3) without spaces
@@ -18,13 +18,13 @@
   * [`app/actors/hyrax/actors/create_with_files_ordered_members_actor.rb`](https://github.com/samvera/hyrax/blob/v2.9.2/app/actors/hyrax/actors/ordered_members_actor.rb)
   * [`config/initializers/hyrax.rb`](https://github.com/samvera/hyrax/blob/v2.9.2/app/actors/hyrax/actors/ordered_members_actor.rb)
 
-## 2.5.0
+## Hyrax 2.5.0
 ### Bug Fixes
 * [Release link](https://github.com/samvera/hyrax/releases/tag/v2.5.0) and [comparison with 2.3.3](https://github.com/samvera/hyrax/compare/v2.3.3...v2.5.0)
 * [Ldp::Conflict](https://github.com/samvera/hyrax/issues/3128) occurring on all new works once it starts
 * Collection thumbnails [don't show in search results](https://github.com/samvera/hyrax/pull/3291)
 
-## 2.6.0
+## Hyrax 2.6.0
 
 ### Support upgrades of bundled gems
 * [Release link](https://github.com/samvera/hyrax/releases/tag/v2.6.0) and [comparison with 2.3.3](https://github.com/samvera/hyrax/compare/v2.3.3...v2.6.0)
@@ -32,13 +32,14 @@
 * Simple Form 5.0.x
 * Browse Everything to 1.0.x
 
-## 2.7.0
+## Hyrax 2.7.0
 * Deprecates collection [file size feature](https://github.com/samvera/hyrax/commit/de538608559fba6401b76d1cc59eb6191fa4591a)
 * Support for non-ascii characters in [filenames](https://github.com/samvera/hyrax/commit/4ae0d3f5c3c0651a32e3517205a15641009a6ec4)
 
-## 2.9.3
+## Hyrax 2.9.3
 * Remove dependency on ES6
 
 ## Already Done
+### Hyrax
 * Upgrade UV and eliminate dependency on the [pul_uv_rails gem](https://github.com/pulibrary/pul_uv_rails) (deprecated)
 * Upgrade IIIF Manifest generation up to 2.9.2 and most aspects of the viewer. See [wiki page](https://github.com/UVicLibrary/Vault/wiki/Upgrading-manifest-generation-to-Hyrax-2.9.2) for more details.
