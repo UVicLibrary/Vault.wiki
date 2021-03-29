@@ -24,4 +24,4 @@
 5. Once in the shell, run `rails s -b 0.0.0.0`
 6. Go to http://localhost:3000 in the browser to see the app running.
 
-## Enabling Developer Tools
+## Enabling Some Developer Tools
