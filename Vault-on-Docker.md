@@ -11,7 +11,7 @@
    * The configset for the new core is in `/opt/solr-8.7.0/server/solr/configsets/vault_docker_config` in the `solr` container. It is mounted locally from `.\solr\vault_docker_config`
 7. Verify the core was created by going to http://localhost:8983/solr/#/vault_dev in your browser.
 8. Restart the web container through the Docker interface or by running `docker restart vault_web_1`.
-9. In your current or a new Powershell window, use `docker exec -it vault_web_1 bash` to 
+9. In your current or a new Powershell window, use `docker exec -it vault_web_1 bash` to run an interactive shell into the `vault_web_1` container.
 10. Go to http://localhost:3000 in the browser to see the app running.
 11. When you want to stop, run `docker-compose stop` in Powershell.
 
@@ -23,6 +23,7 @@
 4. Start an interactive shell by running `docker exec -it vault_web_1 bash`.
 5. Once in the shell, run `rails s -b 0.0.0.0`.
 6. Go to http://localhost:3000 in the browser to see the app running.
+   * Sometimes the web container hangs in the browser. If so, try restarting the `vault_web_1` container.
 7. When you want to stop, run `docker-compose stop` in Terminal/Powershell.
 
 ## Enabling Some Developer Tools
