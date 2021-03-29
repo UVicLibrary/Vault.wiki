@@ -21,7 +21,8 @@
 2. Open a new Powershell/Terminal window and `cd` into the Vault folder.
 3. Run `docker-compose up -d web`.
 4. Start an interactive shell by running `docker exec -it vault_web_1 bash`.
-5. Once in the shell, run `rails s -b 0.0.0.0`
+5. Once in the shell, run `rails s -b 0.0.0.0`.
 6. Go to http://localhost:3000 in the browser to see the app running.
+7. When you want to stop, run `docker-compose stop` in Terminal/Powershell.
 
 ## Enabling Some Developer Tools
