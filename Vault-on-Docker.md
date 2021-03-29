@@ -34,7 +34,7 @@ The web console should already been enabled in `config/environments/development.
     addrinfo.ipv4? ? res << IPAddr.new(addrinfo.ip_address).mask(24) : res
   end
 ```
-byebug should also be enabled through `docker-compose.yml`:
+Byebug should also be enabled through `docker-compose.yml`:
 ```
   web:
   # ...
