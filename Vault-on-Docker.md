@@ -26,4 +26,20 @@
    * Sometimes the web container hangs in the browser. If so, try restarting the `vault_web_1` container.
 7. When you want to stop, run `docker-compose stop` in Terminal/Powershell.
 
-## Enabling Some Developer Tools
+## Developer Tools
+The web console should already been enabled in `config/environments/development.rb`:
+```
+  # From http://meta-lambda.com/rails-5-web-console-and-docker
+  config.web_console.whitelisted_ips = Socket.ip_address_list.reduce([]) do |res, addrinfo|
+    addrinfo.ipv4? ? res << IPAddr.new(addrinfo.ip_address).mask(24) : res
+  end
+```
+byebug should also be enabled through `docker-compose.yml`:
+```
+  web:
+  # ...
+    volumes:
+      - .:/data:consistent
+    stdin_open: true
+    tty: true
+```
