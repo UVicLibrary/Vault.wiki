@@ -39,9 +39,6 @@
 * Deprecates collection [file size feature](https://github.com/samvera/hyrax/commit/de538608559fba6401b76d1cc59eb6191fa4591a)
 * Support for non-ascii characters in [filenames](https://github.com/samvera/hyrax/commit/4ae0d3f5c3c0651a32e3517205a15641009a6ec4)
 
-## Hyrax 2.9.3
-* Remove dependency on ES6
-
 ## Already Done
 ### Hyrax
 * Upgrade UV and eliminate dependency on the [pul_uv_rails gem](https://github.com/pulibrary/pul_uv_rails) (deprecated)
