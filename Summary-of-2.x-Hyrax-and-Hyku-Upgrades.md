@@ -1,4 +1,7 @@
 ## Hyrax 2.4.0
+
+Comparison: https://github.com/samvera/hyrax/compare/v2.3.3...v2.4.0
+
 ### Bug Fixes
 * Inconsistent spacing on [edit works page](https://github.com/samvera/hyrax/pull/3359/commits/bc2e86b1481b078124fb38af35fd091d56d8a7f2)
 * Wraps [long file names](https://github.com/samvera/hyrax/pull/3332/commits/39098be7da7ddfe35f82da3c0c8248fcd0f822e3) without spaces
